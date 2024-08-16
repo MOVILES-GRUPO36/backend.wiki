@@ -1,6 +1,6 @@
 ## Selected problems
-1. University grastronomic offer
-2. Food waste in Bogotpa
+1. University gastronomic offer
+2. Food waste in Bogotá
 3. Los Andes parking app
 4. Student brigade
 
