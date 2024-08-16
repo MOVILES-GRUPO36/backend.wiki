@@ -3,6 +3,7 @@
 ## Members
 - Daniel Santiago Rappy - 201921144
 - Sebastian Gaona - 202012158
+- Sara Benavides Mora - 202022464
 
 ## Interviews
 |Member|Link to interview|
