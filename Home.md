@@ -16,5 +16,5 @@ Welcome to the wiki of our group!
 ## Content:
 
 ### Sprint 1
-
+* [Micro Sprint 2](https://github.com/MOVILES-GRUPO36/backend/wiki/Micro-Sprint-2)
 
