@@ -17,7 +17,7 @@
 
 ## Journey Maps
 
-##Brainstorming process
+## Brainstorming process
 
 ![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
 
