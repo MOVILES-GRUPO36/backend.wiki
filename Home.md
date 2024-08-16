@@ -7,6 +7,7 @@ Welcome to the wiki of our group!
 | Sebastian Gaona | 202012158 | s.gaona@uniandes.edu.co | CodeGao21 |
 | Sara Benavides Mora | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora |
 | Juan José Montenegro Chaves | 202012725 | j.montenegroc@uniandes.edu.co | jmontenegroc |
+| Santiago Andrés Gélvez Galvis | 202212387 | s.gelvez@uniandes.edu.co | PapiGelvez |
 
 ## Content:
 
