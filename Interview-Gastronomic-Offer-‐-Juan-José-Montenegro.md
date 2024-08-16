@@ -1,4 +1,4 @@
-// Interview
+## Interview
 Interviewer: Hello, how are you? 
 Interviewed: Hi, well, what about you? 
 Interviewer: Very well. What's your name? 
@@ -26,7 +26,7 @@ Interviewer: And would you use a platform that allows you to, specifically show 
 Interviewed: Yeah, of course. The daily dilemma is, what am I going to eat today? Where am I going to eat it? So I feel that it would make the decision a lot faster and it would be very difficult. 
 Interviewer: Okay, thank you so much Maria Luisa for your time. 
 Interviewed: Thank you.
-// Insights
+## Insights
 •	Most students each day must face the question “What and where are they going to eat? “
 •	The gastronomic offer of the university doesn´t satisfy nutritional needs 
 •	Most of the restaurants are far away from the main campus and the students must walk long distances to reach these places
