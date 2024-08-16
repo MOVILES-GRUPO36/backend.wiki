@@ -1,4 +1,4 @@
-## # Parking Experience Interview:
+##  Parking Experience Interview:
 
 * How often do you use the university’s parking lot? 
     * I use the university’s parking lot almost every day since I commute to campus by car.
