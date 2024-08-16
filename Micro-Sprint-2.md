@@ -11,10 +11,6 @@
 |Daniel Santiago Rappy|[Interviews Santiago Rappy](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Gastronomic-Offer-Daniel-Santiago-Rappy)|
 |Sebastian Gaona |[Interviews Sebastian Gaona](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Uniandes-Parking-SebastianGaona)|
 
-## Insights 
-
-|Sebastian Gaona |[Insights Parking Experience](https://github.com/MOVILES-GRUPO36/backend/wiki/InsightsParking)|
-
 ## Journey Maps
 
 ## Brainstorming process
