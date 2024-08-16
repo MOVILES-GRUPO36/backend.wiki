@@ -1,6 +1,6 @@
 Welcome to the wiki of our group! 
 
-## Members
+# Members
 | Name | Code | Email | GitHub user |
 |-|-|-|-|
 | Daniel Santiago Rappy | 201921144 |  |  |
@@ -15,6 +15,6 @@ Welcome to the wiki of our group!
 
 ## Content:
 
-# Sprint 1
+### Sprint 1
 
 
