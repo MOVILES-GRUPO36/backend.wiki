@@ -23,6 +23,6 @@
 
 ### Result
 
-![foodwaste (1)](https://github.com/user-attachments/assets/83a1a008-a2fe-4d61-a5f9-2134e358207c)
+![foodwaste (2)](https://github.com/user-attachments/assets/58950be9-b376-4253-a809-019030833067)
 
 ## Solution prototype
