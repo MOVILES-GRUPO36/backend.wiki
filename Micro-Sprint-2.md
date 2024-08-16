@@ -8,7 +8,7 @@
 
 |Member|Link to interview|
 |-|-|
-|Daniel Santiago Rappy|[Interview Santiago Rappy](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Gastronomic-Offer-Daniel-Santiago-Rappy)|
+|Daniel Santiago Rappy|[Interviews Santiago Rappy](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Gastronomic-Offer-Daniel-Santiago-Rappy)|
 |Sebastian Gaona |[Interview Sebastian Gaona](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Uniandes-Parking-SebastianGaona)|
 | Juan Montenegro | [Interview Juan Montenegro](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Gastronomic-Offer-Juan-Jos%C3%A9-Montenegro) |
 
