@@ -1,4 +1,4 @@
-### Welcome to the wiki of our group! 
+Welcome to the wiki of our group! 
 
 ## Members
 | Name | Code | Email | GitHub user |
