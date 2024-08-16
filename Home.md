@@ -4,7 +4,7 @@ Welcome to the wiki of our group!
 | Name | Code | Email | GitHub user |
 |-|-|-|-|
 | Daniel Santiago Rappy | 201921144 | d.rappy@uniandes.edu.co | sanrappy |
-| Sebastian Gaona | 202012158 |  |  |
+| Sebastian Gaona | 202012158 | s.gaona@uniandes.edu.co | CodeGao21 |
 | Sara Benavides Mora | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora |
 | Juan José Montenegro Chaves | 202012725 | j.montenegroc@uniandes.edu.co | jmontenegroc |
 
