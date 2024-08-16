@@ -11,7 +11,7 @@
 |Daniel Santiago Rappy|[Interviews Gastronomic Offer](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Gastronomic-Offer-Daniel-Santiago-Rappy)|
 |Sebastian Gaona |[Interview Los Andes parking app](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Uniandes-Parking-SebastianGaona)|
 | Juan Montenegro | [Interview Gastronomic Offer](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Gastronomic-Offer-Juan-Jos%C3%A9-Montenegro) |
-| Sara Benavides | [Interview Food Waste](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Food-Waste/_edit) |
+| Sara Benavides | [Interview Food Waste in Bogotá](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Food-Waste/_edit) |
 
 ## Journey Maps
 
