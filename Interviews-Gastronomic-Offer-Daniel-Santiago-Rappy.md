@@ -165,3 +165,27 @@ No, I think that covers it.
 
 **Santiago**  
 Okay, thank you very much.
+
+### Insights
+
+#### Situation 1
+- What?: The user gets hungry in the university and wants to find a place to eat that fits his/her cravings and necessities.
+- How?: They ask a friend or just go to one of the places they already know. This makes them maybe get bored of always eating the same or they  just want to experiment something new.
+- Why?: Eating always the same can get monotonous, and finding a new place is sometimes challenging depending on your needs.
+- Who?: A student of Los Andes that has lunch around the university.
+
+#### Situation 2
+- What?: A vegan freshman wants to find a place to eat around the university.
+- How?: They can ask on the groups of social media of the university, maybe ask around. This can frustrate the student since most people may not have those alimentary necessities/preferences, making it hard to find information regarding that.
+- Why?: Most places may have vegetarian alternatives but for a vegan it can get kind of tricky.
+- Who?: A vegan freshman that wants to have a meal around the university.
+
+#### Situation 3
+- What?: A student has the Celiac Disease but one day didn't have time to have breakfast at home before his/her class at 6:30 a.m. He/She needs to find something to eat.
+- How?: They can maybe ask online on social media or ask friends, they can also ask the personnel at the locations. This can be tricky and stressful.
+- Why?: He/She can't fully trust someone on this matter since his/her life can depend on this. 
+- Who?: A student who needs to eat around the university but has the Celiac Disease.
+
+#### Insight 1
+
+Need for a database where it is easy to find the characteristics of the restaurants around the university. Some people have special necessities regarding their diet or have particular cravings at the moment. 
