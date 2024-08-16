@@ -1,4 +1,4 @@
-Parking Experience Interview:
+## # Parking Experience Interview:
 
 * How often do you use the university’s parking lot? 
     * I use the university’s parking lot almost every day since I commute to campus by car.
@@ -19,7 +19,7 @@ Parking Experience Interview:
 * What other features would you like to see in a parking management system?
     *  I’d like to see features like estimated wait times, notifications when a spot becomes available, and perhaps a way to share spots if someone is leaving earlier than expected.
 
-Insights Using the What? How? Why? Who? Method
+# Insights Using the What? How? Why? Who? Method
 
 Situation 1
 What? The user enters the parking lot and immediately joins a long line of cars. How? They experience a wait of 10 to 30 minutes to find an open spot, sometimes circling the lot multiple times. This causes frustration and anxiety about being late. Why? The parking lot is crowded, especially during peak hours, leading to long waits and uncertainty in finding a spot. The lack of real-time information exacerbates the problem. Who? A student who commutes daily to the university. They are often under time pressure due to classes and appointments.
