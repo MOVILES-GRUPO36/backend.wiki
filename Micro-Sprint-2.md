@@ -4,7 +4,7 @@
 3. Los Andes parking app
 4. Student brigade
 
-## Interview summary
+## Interviews summary
 
 ## Interviews audio file/transcript
 
