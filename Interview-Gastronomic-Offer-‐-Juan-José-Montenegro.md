@@ -56,7 +56,7 @@ Interviewer: Okay, thank you so much Maria Luisa for your time.
 Interviewed: Thank you.
 
 ## Insights
-•	Most students each day must face the question “What and where are they going to eat? “
-•	The gastronomic offer of the university doesn´t satisfy nutritional needs 
-•	Most of the restaurants are far away from the main campus and the students must walk long distances to reach these places
-•	Social media has a lot of influence in what young students eat.
+- Most students each day must face the question “What and where are they going to eat? “
+- The gastronomic offer of the university doesn´t satisfy nutritional needs 
+- Most of the restaurants are far away from the main campus and the students must walk long distances to reach these places
+- Social media has a lot of influence in what young students eat.
