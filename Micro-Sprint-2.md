@@ -12,6 +12,7 @@
 |Sebastian Gaona |[Interview Los Andes parking app](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Uniandes-Parking-SebastianGaona)|
 | Juan Montenegro | [Interview Gastronomic Offer](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Gastronomic-Offer-Juan-Jos%C3%A9-Montenegro) |
 | Sara Benavides | [Interview Food Waste in Bogotá](https://github.com/MOVILES-GRUPO36/backend/wiki/Interview-Food-Waste-Sara-Benavides) |
+|Santiago Gélvez | [Interview Student Brigade](https://github.com/MOVILES-GRUPO36/backend/wiki/Interviews-Student-Brigade-Santiago-G%C3%A9lvez) |
 
 ## Journey Maps
 
