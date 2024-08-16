@@ -6,6 +6,7 @@ Welcome to the wiki of our group!
 | Daniel Santiago Rappy | 201921144 | d.rappy@uniandes.edu.co | sanrappy |
 | Sebastian Gaona | 202012158 |  |  |
 | Sara Benavides Mora | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora |
+| Juan José Montenegro Chaves | 202012725 | j.montenegroc@uniandes.edu.co | jmontenegroc |
 
 ## Content:
 
