@@ -209,7 +209,7 @@ Students preparing for exams or needing a quick meal often prioritize nutrition 
 **Halal and Religious Dietary Compliance:**
 Muslim students who follow a halal diet face limited options and often have to compromise or extensively research to find suitable meals. A verified list of halal-certified or accommodating restaurants would alleviate the stress of meal planning and ensure compliance with their dietary needs.
 
-#### Insight 8:
+#### Insight 8
 **More healthy and fit food options:**
 There is a desire among students for more healthy food options at the university. This is particularly important for those who want to maintain a balanced diet or have specific health goals.
 
