@@ -166,26 +166,53 @@ No, I think that covers it.
 **Santiago**  
 Okay, thank you very much.
 
+### Situations
+
+| **Situation** | **What?** | **How?** | **Why?** | **Who?** |
+|---------------|-----------|----------|----------|----------|
+| **Situation 1** | The user gets hungry at the university and wants to find a place to eat that fits their cravings and necessities. | They ask a friend or go to one of the places they already know. This may lead to boredom with the same options, or they may want to try something new. | Eating the same food repeatedly can get monotonous, and finding a new place can be challenging depending on their needs. | A student of Los Andes who has lunch around the university. |
+| **Situation 2** | A vegan freshman wants to find a place to eat around the university. | They can ask on social media university groups or ask around. This can be frustrating since most people may not share their dietary needs, making it hard to find information. | Most places may have vegetarian options, but it can be tricky for a vegan to find suitable options. | A vegan freshman who wants to have a meal around the university. |
+| **Situation 3** | A student with Celiac Disease didn’t have time for breakfast before a 6:30 a.m. class and needs to find something to eat. | They may ask online, ask friends, or ask the personnel at locations. This can be tricky and stressful. | The student cannot fully trust others on this matter since their health could be at risk. | A student who needs to eat around the university but has Celiac Disease. |
+| **Situation 4** | A student has a limited budget but wants to eat out with friends around the university. | They may need to research or ask friends for budget-friendly recommendations, which might involve sacrificing variety or quality. | The student wants to enjoy a meal with friends without overspending while still finding something satisfying. | A budget-conscious student who enjoys socializing and eating out with friends. |
+| **Situation 5** | An international student is looking for food that reminds them of home. | They might search online, ask around, or explore to find a place offering familiar cuisine. They may have to settle for something close enough. | The student feels homesick and wants comfort food that reminds them of their culture and family. | An international student seeking familiar flavors in a foreign country. |
+| **Situation 6** | A student has an important exam and needs a quick, nutritious meal to stay energized. | They might look for healthy options or grab something quick but nutritious, which can be stressful if they are short on time. | The student wants to avoid feeling sluggish or distracted during the exam, believing a healthy meal will help them perform better. | A student focused on maintaining energy levels and mental clarity before an important exam. |
+| **Situation 7** | A student who follows a halal diet is trying to find a place to eat near the university. | They may need to ask around, look for certifications, or stick to vegetarian options if unsure about meat sources, which can be frustrating. | The student wants to ensure their dietary needs are met without compromising their beliefs. | A Muslim student who needs halal food and is navigating limited options around the university. |
+| **Situation 8** | A group of students with different dietary preferences (e.g., vegan, gluten-free, omnivore) want to eat together. | They might research places that cater to all their needs or compromise on a limited but acceptable range of options, which can be time-consuming and unsatisfactory. | They want to enjoy a meal together without anyone feeling left out or having to make significant compromises. | A group of diverse students with varying dietary needs looking for a place that everyone can enjoy. |
+
 ### Insights
 
-#### Situation 1
-- What?: The user gets hungry in the university and wants to find a place to eat that fits his/her cravings and necessities.
-- How?: They ask a friend or just go to one of the places they already know. This makes them maybe get bored of always eating the same or they  just want to experiment something new.
-- Why?: Eating always the same can get monotonous, and finding a new place is sometimes challenging depending on your needs.
-- Who?: A student of Los Andes that has lunch around the university.
-
-#### Situation 2
-- What?: A vegan freshman wants to find a place to eat around the university.
-- How?: They can ask on the groups of social media of the university, maybe ask around. This can frustrate the student since most people may not have those alimentary necessities/preferences, making it hard to find information regarding that.
-- Why?: Most places may have vegetarian alternatives but for a vegan it can get kind of tricky.
-- Who?: A vegan freshman that wants to have a meal around the university.
-
-#### Situation 3
-- What?: A student has the Celiac Disease but one day didn't have time to have breakfast at home before his/her class at 6:30 a.m. He/She needs to find something to eat.
-- How?: They can maybe ask online on social media or ask friends, they can also ask the personnel at the locations. This can be tricky and stressful.
-- Why?: He/She can't fully trust someone on this matter since his/her life can depend on this. 
-- Who?: A student who needs to eat around the university but has the Celiac Disease.
-
 #### Insight 1
+**Need for Easy Community Driven Feedback on Restaurants Around the Campus:**
+There is a need for a community ranking and feedback system where students can share their experiences and recommendations. This would help others make informed decisions about where to eat, especially when trying new places or seeking specific dietary options.
 
-Need for a database where it is easy to find the characteristics of the restaurants around the university. Some people have special necessities regarding their diet or have particular cravings at the moment. 
+#### Insight 2
+**Desire for Variety in Dining Options:**
+Students often get bored with eating at the same places and crave variety. There’s a need for a platform that regularly highlights new or lesser-known dining options around the university to encourage exploration and prevent monotony.
+
+#### Insight 3
+**Support for Dietary Restrictions:**
+Students with specific dietary restrictions, such as Celiac Disease, face challenges in finding safe and trustworthy food options. There’s an opportunity to create a resource or network where students can share reliable, safe dining options for those with medical dietary restrictions.
+
+#### Insight 4
+**Affordability and Budget-Conscious Dining:**
+Students with limited budgets struggle to find affordable yet satisfying meals. A tool that filters restaurants by price range and highlights budget-friendly deals or student discounts would be valuable for those who want to eat out without overspending.
+
+#### Insight 5
+**Cultural and Comfort Food Connection:**
+International students often seek food that reminds them of home, especially when feeling homesick. A guide or community-driven resource that maps out places offering authentic international cuisine could provide comfort and a sense of connection to their culture.
+
+#### Insight 6
+**Quick and Nutritious Meal Options:**
+Students preparing for exams or needing a quick meal often prioritize nutrition to maintain focus and energy. A service that curates and suggests quick, nutritious options close to campus would help students make better food choices under time constraints.
+
+#### Insight 7
+**Halal and Religious Dietary Compliance:**
+Muslim students who follow a halal diet face limited options and often have to compromise or extensively research to find suitable meals. A verified list of halal-certified or accommodating restaurants would alleviate the stress of meal planning and ensure compliance with their dietary needs.
+
+#### Insight 8:
+**More healthy and fit food options:**
+There is a desire among students for more healthy food options at the university. This is particularly important for those who want to maintain a balanced diet or have specific health goals.
+
+### Audio Files
+
+[Interviews Folder on OneDrive](https://uniandes-my.sharepoint.com/:f:/g/personal/d_rappy_uniandes_edu_co/EjyP9Ko36OBBoNITDYPrUi0B1fJdwh8BaeEwb6_hvxknrA?e=JPjx6s)
