@@ -27,4 +27,4 @@
 ## Solution prototype
 We used the strategy "Bodystorming" to expirience the situation and to have a immerse moment to understand our users and the feeling they could have before and after using our app. Everyone participated on the creation of the video by acting, recording or editing it.
 
-**Youtube Link:** [Prototype Video](https://youtu.be/2ePrLuYROYc)
+**Youtube Link:** [Prototype Video](https://youtu.be/r_26BNd8UrU)
