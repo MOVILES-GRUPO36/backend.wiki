@@ -16,6 +16,8 @@
 
 ## Journey Maps
 
+![Colorful Clean Rainbow Customer Journey Map Brainstorm (1)](https://github.com/user-attachments/assets/bf0e6353-d2e5-4997-a33c-384962971e03)
+
 ## Brainstorming process
 
 ![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
