@@ -42,8 +42,30 @@ N: What other features would you like to see in a parking management system?
 F: Prices. Franchise parking lots have variable prices, and you don't know how much they charge per minute in the area. Availability is more complicated, but I guess it can be done. Also, descriptions like size, whether it's covered, if it accepts motorcycles, and things like that.
 (This last question asks for additional considerations for the user into what other pain point they might have regarding the problem of finding somewhere to park their car.)
 
-## Summary and insights
+## Summary
 Fernando is a master's degree student that drives motorcycle and car to the campus. He solves the issue of not finding somewhere to park by using two parking lots, one that is slightly far from campus and another one where he is known to the owner and reserves him a space. In general, he has not suffered much from the issue but has recurred to a solution not so available to everyone. He complains about not knowing the price beforehand and also not knowing the characteristics of a certain parking space, such as available space, motorcycle space or roofing. He finds useful an app where spaces are tracked more from a planning perspective rather than a last resort, if he knows in advance that lots are scarce, he may not even use his car or bike in the first place. Finally, Fernando recognizes useful the need for price tracking as those vary widely between the zone and site descriptions.
+
+## What, How, Why, Who
+
+Situation 1: 
+What: Cars queue up outside parking lots provided by the university, some leave the queue and search elsewhere.
+How: The queue is long and they seem agitated as some may be late to their classes.
+Why: The amount of spaces is limited, there is also only one entrance to the lot.
+Who: A student from the university who is trying to park their car in a secure lot.
+
+Situation 2:
+What: Cars wander slowly around the campus searching for parking lots.
+How: Drivers look everywhere searching for an empty lot as they know the usual, big ones are already packed.
+Why: There is to little space on the university's lots and they look for cheaper lots than the big ones.
+Who: Students from the university trying to park their cars and not spend a fortune at it.
+
+Situation 3: 
+What: Students pay large fees for monthly or yearly access to small parking lots.
+How: Drivers arrange with small lot owners to reserve a slot for a certain period of time, this fills the lots near campus and lowers the total amount of lots available for everyone else.
+Why: Students prefer paying large fees to be near campus and have a safe space for their cars to be while they are studying.
+Who: Student from the university paying high fees for reserved space.
+
+
 
 ## Audio log
 
