@@ -1,4 +1,4 @@
-## Interview structure of the brigade problem, assigned to Santiago Gélvez.
+## Interview structure of the brigade problem
 I had a set of questions prepared before the interviews, but in order to create rapport and make the conversation fluid with the interviewee, I made follow-up questions depending on what they answered.
 
 This was the base set of questions:
@@ -19,3 +19,12 @@ This question is to know if the interviewee would be able to call the line in ca
 
 6. Do you know what is BEU?
 This question is to know if the interviewee is aware of the Student Brigade (Brigada Estudiantil Uniandina). As they are the first ones to answer the emergency call. They also do training.
+
+
+## Interviews (audio files)
+
+## Interview summary
+
+## Situations
+
+## Insights
