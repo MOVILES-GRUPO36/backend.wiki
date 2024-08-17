@@ -29,4 +29,13 @@ This question is to know if the interviewee is aware of the Student Brigade (Bri
 
 ## Situations
 
+### For the first interviewee, who has no first aid knowledge:
+| Situation | What? | How? | Why? | Who? |
+| - | - | - | - | - |
+| 1 | Juan Álvaro notices someone just collapsed, he runs towards the person to help | The situation affects him negatively, but he tries to keep calm. He is kind of lost but proceeds to try to guess the reason of the collapse by observing the person | He knows that there are all sorts of emergencies, and depending on that, the course of action can vary significantly | Juan Álvaro (a non-brigadier) and a third-party|
+
+### For the second interviewee, who has first aid knowledge:
+| Situation | What? | How? | Why? | Who? |
+| - | - | - | - | - |
+
 ## Insights
