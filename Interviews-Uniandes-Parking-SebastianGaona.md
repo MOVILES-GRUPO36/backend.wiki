@@ -19,6 +19,10 @@
 * What other features would you like to see in a parking management system?
     *  I’d like to see features like estimated wait times, notifications when a spot becomes available, and perhaps a way to share spots if someone is leaving earlier than expected.
 
+#Why this questions?
+
+The questions in this interview are designed to gather detailed insights into the user’s experiences, frustrations, and needs related to parking at the university. The initial questions about the frequency of use and typical experience aim to establish a baseline understanding of the user's daily routine and challenges, helping to empathize with their situation. Subsequent questions delve into specific pain points, such as wait times and the impact on their schedule, to uncover the core problems and their emotional responses. Questions about potential solutions, such as real-time information and reservation systems, explore the user's openness to new tools and services, while also identifying additional features they might find valuable.
+
 ## Insights Using the What? How? Why? Who? Method
 
 Situation 1
