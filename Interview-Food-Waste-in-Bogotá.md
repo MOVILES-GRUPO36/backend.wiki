@@ -10,9 +10,23 @@ I introduced myself, explained the pourpose of the interview and asked for the p
 	
 **Interviewee:** Trato de hacer menús súper fáciles y que se preparan en el momento. Las carnes son previamente asadas cuando el cliente llega para evitar tener comidas cocinadas. Cuando se me está aumentando la venta, que la gente está esperando, aumento la producción de asado o de guisos porque sé que va a salir la comida. Entonces ahí yo creo que el jefe aplica eso de que no haya tanto desperdicio, porque uno es déficit para él y segundo es déficit para mí, porque también tengo que cuidar mucho la comida por ese lado. En este restaurante estamos más preparados para eso, uno porque me cuido el bolsillo, 2 porque le cuido el bolsillo al jefe.
 
+Yo manejo mucho la técnica de ventas por eso, porque yo hago poquito menú, si yo sé que estoy vendiendo, un ejemplo 30 almuerzos, yo hago 35, me paso de cinco almuerzos, pero le aumento al asado que es el que no se me daña el guiso si no me gusta dejarlo un día para otro.
+
+Ejemplo yo como chef, yo lo que trato es no usar tomate, poco tomate porque eso me contamina la comida para el día siguiente, trato de usar menos aliño posible y solamente verduras que se me puedan conservar la comida de un día para otro.
+
+Un ejemplo, no sazono la carne con salsa porque se me contamina, solamente utilizo ajo, sal, un poquito de color que es achote, todo natural cocido para que no se me contamine la carne, porque lo que es la maggi y todo eso tiende a que se dañe la carne más rápido.
+
 **Interviewer:** ¿Cómo manejas (o cómo maneja tu negocio) el exceso de comida al final del día? ¿Has considerado alguna vez regalar los alimentos sobrantes? ¿Por qué sí o por qué no? **Purpose:** to know if they are willing to do something else with their leftovers.
 
 **Interviewee:** Evito eso, aunque el corazón se me parta estoy tratando de evitar una demanda. Si un niño o una persona de la calle se me contamina de pronto con una sopa amanecida o algo, prefiero regalarla al mismo día, pero comida vieja no regalo y evito eso porque qué tal que yo regalo una sopa en un momento y se le atraviese un hueso, una vaina o le salga algo, nunca sabe, uno tiene que tener cuidado, pero evita alguna demanda, alguna intoxicación con una persona de la calle.
+
+**Interviewer:** ¿Si al final del día, aunque hayas como preparado los almuerzos promedio, si aún sobra comida, qué hacen con esa comida? **Purpose:** to understand the manage of leftovers.
+
+**Interviewee:** Si aún sobra, dependiendo qué tipo de proteína me quede, normalmente si es un asado, pues lo tiro en juliana y lo guardo para el día siguiente y lo hago en bistec o lo hago sofrito en goulash con verdura. 
+
+Entonces cuando es asado, el asado no se desperdicia porque no es guiso, o sea el asado yo lo que hago es carne goulash en verdura, la salteo y sale al día siguiente normal, porque obviamente tenemos freezer, tenemos todo para conservar la proteína.
+
+Cuando son tipo de guisos, normalmente hago poco guiso y a mi los guisos es lo que más se me vende, entonces trato de mantener siempre, por eso me lo manejan en restaurante, una estadística de venta de insumos, de cómo salen los servicios y trato de cuando ya son un ejemplo, si ya son las 4:00 p.m. que es hasta la hora de almuerzo, los últimos almuerzos son los que coronan, porque trato de sacar todo lo que se me puede dañar, entonces trato mejor que la gente se vaya bien con más comida y que ya si el cliente deja ya es opcional.
 	
 **Interviewer:** ¿Qué opinas de usar una app para conectar a consumidores con negocios que tienen alimentos sobrantes? **Purpose:** I want to get the validation of the hypothesis
 
