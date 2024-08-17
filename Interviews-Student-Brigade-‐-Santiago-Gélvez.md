@@ -46,3 +46,13 @@ This question is to know if the interviewee is aware of the Student Brigade (Bri
 | 4 | Jaime is on the terrace of building Q, and observes someone is dangerously close to the railing. First off, he calls for help | Jaime also feels distress, he thinks the person is going to jump | He acknowledges he doesn't have the knowledge or experience for those cases, even though he has first aid experience. He has never had this situation before | Jaime (a non-brigadier, but with first aid knowledge) and a third-party who wants to commit suicide . Both students at Los Andes University |
 
 ## Insights
+### First interviewee (non-brigadier with no first aid knowledge):
+1. Some people would try to take action by themselves, while help arrives. This could be good or it could worsen the situation.
+2. The course "Seguridad y Salud" is valuable for students, as they learn information regarding security and the emergency line extension.
+3. People wouldn't know what to do if they witness a suicide attempt.
+4. Emotion management is crucial in these situations, a nervous person caring for the injured could have shaky hands and mess things up. Calm is important.
+### Second interviewee (non-brigadier with no first aid knowledge):
+1. Even if a person knows first aid, if they don't know where the kits are, they can't do much in certain situations.
+2. In his case, he acknowledged he couldn't do much in the hypoteticall suicide attempt situation and would prefer to call for help.
+3. Luckily, both interviewees knew the emergency line extension. Do all uniandinos know the extension? What if they don't?
+4. This is all assuming a brigadier would certainly arrive. What if they don't? What if they arrive too late? How fast is the process Juan Álvaro and Jaime do not see? Will someone always pick up when extension 0000 is dialed?
