@@ -56,7 +56,26 @@ Interviewer: Okay, thank you so much Maria Luisa for your time.
 Interviewed: Thank you.
 
 ## Insights
-- Most students each day must face the question “What and where are they going to eat? “
-- The gastronomic offer of the university doesn´t satisfy nutritional needs 
-- Most of the restaurants are far away from the main campus and the students must walk long distances to reach these places
-- Social media has a lot of influence in what young students eat.
+Insight 1: 
+What: University students frequently struggle with the daily question of what and where to eat.
+How: They must make this decision amid limited on-campus food options and varying personal preferences.
+Why: The daily demands of university life require quick and convenient food choices, but the limited options make this decision challenging.
+Who: The affected group is university students, particularly those with tight schedules who need to make fast decisions about their meals.
+
+Insight 2: 
+What: The university's gastronomic offerings do not satisfy students' nutritional needs.
+How: The available food options often lack the variety and quality necessary to meet a balanced diet.
+Why: The limited on-campus food choices force students to settle for meals that may not provide adequate nutrition.
+Who: This affects university students who rely on campus food services for their daily meals.
+
+Insight 3: 
+What: Many restaurants are located far from the main campus, making it difficult for students to access them.
+How: Students have to walk long distances to reach these off-campus dining options.
+Why: The main campus lacks sufficient nearby dining options, pushing students to venture farther for better choices.
+Who: University students, especially those with limited time between classes, are most affected by the distance to available food options.
+
+Insight 4:
+What: Social media significantly influences what young students eat.
+How: Students often discover new restaurants and food options through platforms like Instagram and university-affiliated pages.
+Why: The presence of targeted promotions and advertisements on social media guides students' dining choices.
+Who: University students, particularly those who are active on social media, are influenced by the content they encounter online when deciding where to eat.
