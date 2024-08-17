@@ -45,3 +45,14 @@ Here we will describe the performed brainstorming process and the solution that 
 
 * After the analysis of the features of Too Good To Go we looked to our Miro board and selected a feature that this app do not have.
 * Our wow feature is the option of alert messages for free food with a limited time to pick it up for those restaurants that want to give it for free or for the food that the could not sell on the app and they need to put it on the trash.
+
+## 8. Search for doable features
+
+* We did a investigation over the technologies that we need to use to implement the features that we wanted.
+* Discard those features that we do not wanted to implement (they are not doable or do not help to solve our problem)
+* Select the main feautres for our app.
+
+## 9. Evaluate the process
+
+* Reflect on the brainstorming process itself. We analized what worked well and what could be improved for future sessions.
+* We collected all the feedback for next sessions.
