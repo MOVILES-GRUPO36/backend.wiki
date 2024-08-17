@@ -22,11 +22,7 @@
 
 ## Brainstorming process
 
-![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
-
-### Result
-
-![foodwaste (2)](https://github.com/user-attachments/assets/58950be9-b376-4253-a809-019030833067)
+[Brainstorming detail](https://github.com/MOVILES-GRUPO36/backend/wiki/Brainstorming-process)
 
 ## Solution prototype
 We used the strategy "Bodystorming" to expirience the situation and to have a immerse moment to understand our users and the feeling they could have before and after using our app. Everyone participated on the creation of the video by acting, recording or editing it.
