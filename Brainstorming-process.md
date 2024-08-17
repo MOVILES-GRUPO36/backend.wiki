@@ -11,6 +11,7 @@ Here we will describe the performed brainstorming process and the solution that 
 **Image 1**
 
 ![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
+*Working hard, our other teammates were on a zoom call at the moment.*
 
 ## 2. Set the environment
 
