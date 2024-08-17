@@ -35,3 +35,13 @@ Here we will describe the performed brainstorming process and the solution that 
 **Image 2**
 
 ![foodwaste (2)](https://github.com/user-attachments/assets/58950be9-b376-4253-a809-019030833067)
+
+## 6. Search similar apps
+
+* We found the app Too Good To Go that operates in Europe and solves the same problem that we want to solve. 
+* We did not find a similar app for Colombia.
+
+## 7. Select our Wow feature
+
+* After the analysis of the features of Too Good To Go we looked to our Miro board and selected a feature that this app do not have.
+* Our wow feature is the option of alert messages for free food with a limited time to pick it up for those restaurants that want to give it for free or for the food that the could not sell on the app and they need to put it on the trash.
