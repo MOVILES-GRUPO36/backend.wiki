@@ -25,7 +25,6 @@ This question is to know if the interviewee is aware of the Student Brigade (Bri
 [First Interviewee: Juan Álvaro Cobos](https://uniandes-my.sharepoint.com/:u:/g/personal/s_gelvez_uniandes_edu_co/EXgy-thhe-JPkVwBDwtjuP0BpK_nkkZVA3IRaKnvwrQVaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=OiSjPU)
 
 [Second interviewee: Jaime Gutiérrez](https://uniandes-my.sharepoint.com/:u:/g/personal/s_gelvez_uniandes_edu_co/EcM4WBgDAB5Lq5Ra2Z7PaA8BQTWXuA4T85BcxQ9vMv5VKQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Hq1xxA)
-## Interview summary
 
 ## Situations
 
