@@ -65,6 +65,12 @@ How: Drivers arrange with small lot owners to reserve a slot for a certain perio
 Why: Students prefer paying large fees to be near campus and have a safe space for their cars to be while they are studying.
 Who: Student from the university paying high fees for reserved space.
 
+Situation 4: 
+What: Students that have a car prefer not to use them because parking spaces are scarce and expensive.
+How: Students opt for unsafe and busy public transport as they believe parking is too much of a problem.
+Why: Parking spaces can get full very fast and early in the morning, and those available may be quite pricy for the average student.
+Who: Students that have a car available but opt to not drive due to the low amount of spaces available near and their high fares.
+
 
 
 ## Audio log
