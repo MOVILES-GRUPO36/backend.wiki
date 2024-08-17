@@ -51,7 +51,7 @@ This question is to know if the interviewee is aware of the Student Brigade (Bri
 2. The course "Seguridad y Salud" is valuable for students, as they learn information regarding security and the emergency line extension.
 3. People wouldn't know what to do if they witness a suicide attempt.
 4. Emotion management is crucial in these situations, a nervous person caring for the injured could have shaky hands and mess things up. Calm is important.
-### Second interviewee (non-brigadier with no first aid knowledge):
+### Second interviewee (non-brigadier with first aid knowledge):
 1. Even if a person knows first aid, if they don't know where the kits are, they can't do much in certain situations.
 2. In his case, he acknowledged he couldn't do much in the hypoteticall suicide attempt situation and would prefer to call for help.
 3. Luckily, both interviewees knew the emergency line extension. Do all uniandinos know the extension? What if they don't?
