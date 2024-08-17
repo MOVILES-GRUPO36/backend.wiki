@@ -12,19 +12,19 @@ N: How often did you bring your own vehicle to the university?
 F: Currently, I bring it once every two weeks because I'm not at the university all the time. When I was an undergraduate, I used a motorcycle and a car, but not the car as much due to costs and traffic jams.
 (This question serves to know how much the interviewee knows about the current ecosystem of parking spaces near the campus and how much do they engage with parking lots.)
 
-N: Which parking lots did you use near the university?
+N: Which parking lots did you frequent near the university?
 
 F: I used two parking lots, one very close and another near Tadeo.
 (This question serves to check how many options does the user uses normally.)
 
-N: Did you always opt for third-party parking instead of the options provided by the university?
+N: Did you always opt for third-party parking instead of the one provided by the university?
 
 F: Yes, I never liked the university's parking. Because of a library fine, I couldn't take my car out. It took me a long time to retrieve it because of the fine.
 (Following the previous question, the user opt for not using university's provided alternatives, this question serves to check why does the in place alternatives fail.)
 
 N: What are the most frustrating aspects of using the parking lot?
 
-F: The price. They are very variable. Availability near the university is also difficult, although since I knew the parking lot owners, they would save me a spot. I also opted for covered parking, especially when I brought the motorcycle. If I see that it's raining, I opt for covered parking.
+F: The price. They are very variable. Availability near the university is also difficult, although since I knew the parking lot owners, they would save me a spot, but it was usually full and did not let anyone in. I also opted for covered parking, especially when I brought the motorcycle. If I see that it's raining, I opt for covered parking.
 (This question serves to stick out pain point in the user.)
 
 N: Have you ever been unable to park because the parking lot was full? How did you handle the situation?
@@ -32,9 +32,9 @@ N: Have you ever been unable to park because the parking lot was full? How did y
 F: No, I always had a spot because I knew the parking lot owners.
 (By asking this question, we check for possibilities and alternative solutions.)
 
-N: Do you think having real-time information about parking availability would be useful? Why or why not?
+N: Do you think having real-time information about parking availability would be useful?
 
-F: That would be helpful, not only for parking nearby but also for planning. If I know a place is already full at my arrival time, I wouldn't bring a vehicle. It's more for planning ahead than for checking once you're there.
+F: That would be helpful, not only for parking nearby but also for planning. If I know a place is already full at my arrival time, I wouldn't bring a vehicle. It's more for planning ahead than for checking once you're there. Real-time would be more for when you are on a tight spot but if I know beforehand if a place is available then I would go there.
 (This question serves as an opener to the last question by prompting the interviewee with a possibility of a basic solution that solves the problem and their consideration on why does it solve it.)
 
 N: What other features would you like to see in a parking management system?
@@ -44,3 +44,9 @@ F: Prices. Franchise parking lots have variable prices, and you don't know how m
 
 ## Summary and insights
 Fernando is a master's degree student that drives motorcycle and car to the campus. He solves the issue of not finding somewhere to park by using two parking lots, one that is slightly far from campus and another one where he is known to the owner and reserves him a space. In general, he has not suffered much from the issue but has recurred to a solution not so available to everyone. He complains about not knowing the price beforehand and also not knowing the characteristics of a certain parking space, such as available space, motorcycle space or roofing. He finds useful an app where spaces are tracked more from a planning perspective rather than a last resort, if he knows in advance that lots are scarce, he may not even use his car or bike in the first place. Finally, Fernando recognizes useful the need for price tracking as those vary widely between the zone and site descriptions.
+
+## Audio log
+
+https://github.com/user-attachments/assets/d0045194-8a2d-42c5-95d2-91e2e4ee4598
+
+
