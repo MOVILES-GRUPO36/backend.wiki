@@ -8,10 +8,8 @@ Here we will describe the performed brainstorming process and the solution that 
 * We selected one of the 4 problems.
 * We selected the food waste in Bogotá problem and started to think about the type of ideas that we wanted to generate.
 
-**Image 1**
-
 ![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
-*Working hard, our other teammates were on a zoom call at the moment.*
+*Figure 1: Working hard, our other teammates were on a zoom call at the moment.*
 
 ## 2. Set the environment
 
@@ -33,9 +31,8 @@ Here we will describe the performed brainstorming process and the solution that 
 
 * We gave 5 minutes to put a emoji on the most important post-its and to join with a row those ideas that are realted. (Look image 2 to see the final board).
 
-**Image 2**
-
 ![foodwaste (2)](https://github.com/user-attachments/assets/58950be9-b376-4253-a809-019030833067)
+*Figure 2*
 
 ## 6. Search similar apps
 
