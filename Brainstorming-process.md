@@ -1,0 +1,7 @@
+## Introduction
+
+![Imagen de WhatsApp 2024-08-15 a las 17 03 58_2997e3d2](https://github.com/user-attachments/assets/02ba4308-2e64-4afc-85ed-86e3936c510b)
+
+### Result
+
+![foodwaste (2)](https://github.com/user-attachments/assets/58950be9-b376-4253-a809-019030833067)
