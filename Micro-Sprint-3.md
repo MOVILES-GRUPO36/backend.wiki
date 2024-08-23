@@ -13,7 +13,7 @@ The combination of utility (finding businesses) and delight (surprise boxes and 
 
 #### - **The Darling: Map of businesses and filters for vegans/vegetarians/celiac-safe options**
 This idea is your team's favorite because it aligns with personal preferences and possibly the values of the team (e.g., promoting inclusivity by catering to specific dietary needs). The focus on filters that accommodate different diets is important for inclusivity, and the map adds convenience.
-It’s the idea that resonates most with your team on a personal level, we find the map and interactive and intuitive way of finding nearby businesses, as well as being easy to implement. Also, we recognize that not all people can eat animal-based food, for example, and cannot exclude them from our solution.
+It’s the idea that resonates most with your team on a personal level, we find the map and interactive and intuitive way of finding nearby businesses, as well as being easy to implement.
 
 #### - **The Long Shot: Recommendation algorithm and making reservations for foods**
 This idea is placed in the Long Shot category because it involves significant complexity and risk. Developing a sophisticated recommendation algorithm requires advanced data analytics and machine learning capabilities, which might be challenging given the current resources. Similarly, allowing users to make reservations for food adds logistical complexity. However, if successful, this feature could significantly enhance user experience and loyalty by offering personalized suggestions and a seamless reservation process.
