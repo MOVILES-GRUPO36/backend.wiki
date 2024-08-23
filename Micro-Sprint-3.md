@@ -1,5 +1,7 @@
 ## 1. Brainstorming: explanation and evidence
 
+[Brainstorming. No changes made](https://github.com/MOVILES-GRUPO36/backend/wiki/Brainstorming-process)
+
 ## 2. Decision process and explanation
 
 ## 3. Empathy maps
