@@ -33,4 +33,7 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ## 4. Personas
 
+![persona1 (1)](https://github.com/user-attachments/assets/13e6d1c9-267e-4d63-9090-7c3693b78086)
+
+
 ## 5. Description of the solution
