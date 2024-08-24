@@ -26,6 +26,9 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ![Untitled_2024-08-23_22-06-08](https://github.com/user-attachments/assets/3f747b24-f882-4a9b-b9e2-e018279dcbf4)
 
+![Screen Shot 2024-08-23 at 7 01 48 PM](https://github.com/user-attachments/assets/2b10660e-607e-4e70-92c5-dfad56ae618d)
+
+
 
 ## 4. Personas
 
