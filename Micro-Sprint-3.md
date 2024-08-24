@@ -30,6 +30,7 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ![Untitled_2024-08-24_04-01-40](https://github.com/user-attachments/assets/b70fac15-2a41-443f-9227-d8cca4c03dbc)
 
+![Untitled_2024-08-24_04-25-16](https://github.com/user-attachments/assets/914216d1-771f-434c-bd0a-ced5f6c95790)
 
 ## 4. Personas
 
