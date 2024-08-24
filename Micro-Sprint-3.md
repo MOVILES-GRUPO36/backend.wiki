@@ -24,7 +24,7 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ![college student_2024-08-23_20-55-11](https://github.com/user-attachments/assets/2e744ec9-e8f4-450d-8bfe-8b617b0efae4)
 
-![Untitled_2024-08-23_22-06-08](https://github.com/user-attachments/assets/3f747b24-f882-4a9b-b9e2-e018279dcbf4)
+![Untitled_2024-08-24_04-11-34](https://github.com/user-attachments/assets/dc54d6b7-bad7-4430-8261-807087759e21)
 
 ![Screen Shot 2024-08-23 at 7 04 55 PM](https://github.com/user-attachments/assets/c4345781-4e43-42a9-acc3-76057cdc59a8)
 
