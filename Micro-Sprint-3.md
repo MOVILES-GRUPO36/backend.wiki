@@ -36,5 +36,8 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ![persona1 (1)](https://github.com/user-attachments/assets/13e6d1c9-267e-4d63-9090-7c3693b78086)
 
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/9532d78b-1cc5-47ff-8263-37694e9a3a2e)
+
+
 
 ## 5. Description of the solution
