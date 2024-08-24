@@ -3,6 +3,7 @@
 [Brainstorming. No changes made](https://github.com/MOVILES-GRUPO36/backend/wiki/Brainstorming-process)
 
 ## 2. Decision process and explanation
+For this section we used the decision-making technique called "The four lenses framework". It helped us to categorize ideas based on different perspectives and criteria.
 
 #### - **The Rational Choice: Catalog of businesses and foods they offer (with brief descriptions)**
 This idea is categorized as the Rational Choice because it's the most straightforward and achievable option given the current resources and conditions. Creating a catalog is a manageable task that doesn't require advanced technology, and it provides users with essential information to make informed decisions. It's a feasible starting point that ensures the app can offer value without overwhelming your team or the users. It's a basic, necessary feature that any food-related app would need, and it can be developed with minimal complexity.
