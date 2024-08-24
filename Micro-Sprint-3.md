@@ -28,7 +28,7 @@ This idea is placed in the Long Shot category because it involves significant co
 
 ![Screen Shot 2024-08-23 at 7 04 55 PM](https://github.com/user-attachments/assets/c4345781-4e43-42a9-acc3-76057cdc59a8)
 
-
+![EmpathyMapDad](https://github.com/user-attachments/assets/d79beb3f-6047-4c89-a256-542000f1b64e)
 
 
 ## 4. Personas
