@@ -34,6 +34,8 @@ This idea is placed in the Long Shot category because it involves significant co
 ![Untitled_2024-08-24_04-25-16](https://github.com/user-attachments/assets/914216d1-771f-434c-bd0a-ced5f6c95790)
 
 ## 4. Personas
+Persona by Juan Montenegro
+![persona drawio](https://github.com/user-attachments/assets/e963d3c0-19ec-4e68-a1a5-fff9f38eadc0)
 
 ![persona1 (1)](https://github.com/user-attachments/assets/13e6d1c9-267e-4d63-9090-7c3693b78086)
 
