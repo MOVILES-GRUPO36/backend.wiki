@@ -12,8 +12,8 @@ This idea is likely to delight users because it offers a more personalized and e
 The combination of utility (finding businesses) and delight (surprise boxes and dietary filters) makes this feature likely to create a positive and memorable user experience.
 
 #### - **The Darling: Map of businesses and filters for vegans/vegetarians/celiac-safe options**
-This idea is your team's favorite because it aligns with personal preferences and possibly the values of the team (e.g., promoting inclusivity by catering to specific dietary needs). The focus on filters that accommodate different diets is important for inclusivity, and the map adds convenience.
-It’s the idea that resonates most with your team on a personal level, we find the map and interactive and intuitive way of finding nearby businesses, as well as being easy to implement.
+This idea is our team's favorite because it aligns with personal preferences and possibly the values of the team (e.g., promoting inclusivity by catering to specific dietary needs). The focus on filters that accommodate different diets is important for inclusivity, and the map adds convenience.
+It’s the idea that resonates most with our team on a personal level, we find the map and interactive and intuitive way of finding nearby businesses, as well as being easy to implement.
 
 #### - **The Long Shot: Recommendation algorithm and making reservations for foods**
 This idea is placed in the Long Shot category because it involves significant complexity and risk. Developing a sophisticated recommendation algorithm requires advanced data analytics and machine learning capabilities, which might be challenging given the current resources. Similarly, allowing users to make reservations for food adds logistical complexity. However, if successful, this feature could significantly enhance user experience and loyalty by offering personalized suggestions and a seamless reservation process.
@@ -35,10 +35,12 @@ This idea is placed in the Long Shot category because it involves significant co
 ## 4. Personas
 
 ![persona1 (1)](https://github.com/user-attachments/assets/13e6d1c9-267e-4d63-9090-7c3693b78086)
+
 Persona: Young Worker by Sebastián Gaona
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/9532d78b-1cc5-47ff-8263-37694e9a3a2e)
 
-
+Persona by Sara Benavides Mora
+![Persona1 drawio](https://github.com/user-attachments/assets/3c15967f-d32b-4551-a3a2-7893b3deb8f2)
 
 ## 5. Description of the solution
 
