@@ -28,5 +28,5 @@ Our city confronts several critical challenges such as ensuring that everyone ha
 * **What are the most popular products amongst users?**
 * **What type of restaurants/markets are joining our app?**
 ### Type 5 or Type *
-* **What are the top 3 drop-off points?** This means instances when users disengage, either by abandoning a task midway or closing the app. Improving this drop-off points by making the app more intuitive and easy-going for new users. (Type 1 and 2)
+* **What are the top 3 drop-off points?** This means instances when users disengage, either by abandoning a task midway or closing the app. We could improve these drop-off points by making the app more intuitive and easy-going for new users. (Type 1 and 2)
 ## 6. VD Map
