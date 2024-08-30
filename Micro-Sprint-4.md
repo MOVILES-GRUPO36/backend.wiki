@@ -19,7 +19,7 @@ Our city confronts several critical challenges such as ensuring that everyone ha
 * **Which incentives could be offered to re-engage inactive users?** Offering discounts or personalized offers based on past purchases could help re-engage users.
 * **What factors influence repeat purchases?** Is it price? Food Quality? Purchasing hours? The more we understand this, the better. We could adjust those factors so users repeat purchases even more.
 * **How does the business rating correlate with its sales?** This question is focused on improving businesses as users' experiences. Answers to this question could help businesses with their issues (maybe quality, service hours, service).
-* ****
+
 ### Type 3
 * **Which is the most used feature by users?** This question is pretty straightforward.
 * **Which is the least used feature by users?** This question is pretty straightforward.
