@@ -25,8 +25,8 @@ Our city confronts several critical challenges such as ensuring that everyone ha
 * **Which is the least used feature by users?** This question is pretty straightforward.
 * **Which is the least used feature by businesses?** This question is pretty straightforward. This 3 questions could help improve/modify/delete those features.
 ### Type 4
-* **What are the most popular products amongst users?**
-* **What type of restaurants/markets are joining our app?**
+* **What are the most popular products amongst users?**  If a particular type of product is consistently popular on the app, manufacturers and food producers can develop or adjust their offerings to align with these preferences. Furthermore, brands can make marketing strategies based on the popularity of certain products.
+* **What type of restaurants/markets are joining our app?** Companies can use this data to understand which segments of the food service industry are growing in popularity within the app's ecosystem, or which cuisines are more popular amongst the "sustainable" community. Then, businesses that cater to these niches and expand their presence in these areas.
 ### Type 5 or Type *
 * **What are the top 3 drop-off points?** This means instances when users disengage, either by abandoning a task midway or closing the app. We could improve these drop-off points by making the app more intuitive and easy-going for new users. (Type 1 and 2)
 ## 6. VD Map
