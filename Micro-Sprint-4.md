@@ -5,6 +5,8 @@ Our city confronts several critical challenges such as ensuring that everyone ha
 **Our app** addresses the problem of food waste by connecting consumers with businesses that have a surplus in food. The app allows the users to purchase unsold food at a reduced price, helping to reduce waste, lower carbon emissions, and promote a more sustainable food system while also providing affordable meals to consumers.
 
 ## 2. Analytics persona
+![Analytics persona drawio (2)](https://github.com/user-attachments/assets/163b06a2-7bf6-4e1a-9060-4e50794d7a41)
+
 
 ## 3. PAS list
 
