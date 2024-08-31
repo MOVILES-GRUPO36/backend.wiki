@@ -1,8 +1,20 @@
 ## 1. Problem and solution description
 
-Our city confronts several critical challenges such as ensuring that everyone has access to nutritious and affordable food, addressing pollution caused by excessive food waste, and raising awareness about fair access to food and the environmental impact of our current food production system.
+Our city faces several critical challenges that require urgent attention. One of the foremost issues is ensuring that everyone has access to nutritious and affordable food. Despite advances in agricultural technology and food distribution, many residents still struggle to access healthy meals within their budget. Also, there is a significant problem with pollution caused by excessive food waste, which not only impacts the environment but also represents a missed opportunity to provide sustenance to those in need.
 
-5 pa' las 12 addresses the problem of food waste by connecting consumers with businesses that have a surplus in food. The app allows the users to purchase unsold food at a reduced price, helping to reduce waste, lower carbon emissions, and promote a more sustainable food system while also providing affordable meals to consumers.
+Addressing these issues involves raising awareness about the inequities in food access and the environmental consequences of our current food production system. The way we produce, distribute, and consume food has dramatically huge effects on both our health and the planet. Therefore, it is crucial to adopt strategies that tackle these challenges holistically.
+
+One innovative solution to these problems is the app 5 pa' las 12, which specifically targets the issue of food waste. The app serves as a bridge between consumers and businesses that have surplus food. Through the platform, users can purchase unsold food at a reduced price. This approach has several benefits like:
+
+* Reducing Waste: By purchasing surplus food, users help minimize the amount of food that ends up in landfills, thereby decreasing overall waste.
+
+* Lowering Carbon Emissions: Reducing food waste helps cut down on methane emissions from decomposing food, which is a significant contributor to greenhouse gas emissions.
+
+* Promoting Sustainability: The app supports a more sustainable food system by encouraging the efficient and fair use of available resources and reducing the environmental impact associated with food production.
+
+* Providing Affordable Meals: It offers consumers access to affordable, nutritious meals, making it easier for individuals and families to maintain a healthy diet without straining their budgets.
+
+By tackling food waste and promoting a more equitable and sustainable food system, 5 pa' las 12 makes a difference on the way we use food surplus, social inequality and environmental protection.
 
 ## 2. Analytics persona
 ![Analytics persona drawio (2)](https://github.com/user-attachments/assets/163b06a2-7bf6-4e1a-9060-4e50794d7a41)
