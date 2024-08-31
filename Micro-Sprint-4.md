@@ -61,3 +61,4 @@ By tackling food waste and promoting a more equitable and sustainable food syste
 ### Type 5 or Type *
 * **What are the top 3 drop-off points?** This means instances when users disengage, either by abandoning a task midway or closing the app. We could improve these drop-off points by making the app more intuitive and easy-going for new users. (Type 1 and 2)
 ## 6. VD Map
+[Untitled Diagram.drawio.pdf](https://github.com/user-attachments/files/16823626/Untitled.Diagram.drawio.pdf)
