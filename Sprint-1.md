@@ -80,6 +80,20 @@ Charge a yearly administrative fee to partners, including restaurants, cafes, an
 
 The annual administrative fee offers several benefits. It creates a stable and predictable revenue stream for the app, which aids in financial planning and stability. By charging a yearly fee, we encourage businesses to commit to using the platform long-term, helping to build stronger and more reliable partnerships. Additionally, the fee supports the app’s operational costs, such as platform maintenance, customer support, and other essential administrative functions.
 
+### Value proposal
+"5 pa' las 12" offers a smart and sustainable solution to tackle food waste while making nutritious, affordable meals accessible to everyone. By connecting consumers with local businesses that have surplus food, the app creates a win-win scenario for both sides. Consumers benefit from discounted, healthy meals, while businesses reduce food waste and recover costs from unsold items.
+
+Our platform addresses three critical needs:
+
+- Reducing Food Waste: By facilitating the sale of surplus food, we help minimize the amount of food that ends up in landfills, contributing to a more sustainable environment.
+
+- Affordable, Nutritious Meals: We empower individuals and families, especially those on tight budgets, to access high-quality, nutritious meals at a fraction of the usual cost.
+
+- Supporting Local Businesses: The app allows businesses to turn potential waste into profit, reaching new customers and contributing to a more efficient food economy.
+With "5 pa' las 12", you not only save money but also actively contribute to reducing environmental impact and fostering a more equitable food system.
+
+
+
 ## PAS
 
 | **#** | **Problem**                                                                                     | **Alternative**                                                                                                                  | **Solution**                                                                                                                            |
