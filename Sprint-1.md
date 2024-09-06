@@ -35,7 +35,7 @@ Note: Use the book’s framework (user action, system response, and execution co
 
 Provide 12 quality scenarios for your solution.
 Note: Use the book’s framework (scenario name, quality attributes, app status and context, changes in the context, and system reaction). This will be evaluated in the Wiki.
-- [ ] Create 6 quality scenarios. **Santiago R**
+- [x] Create 6 quality scenarios. **Santiago R**
 - [ ] Create 6 quality scenarios. **Sebastián**
 
 ***
@@ -59,3 +59,10 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 ## Functional Scenarios
 
 ## Quality Scenarios
+
+1. A user is using the app in a low-light environment. The app’s interface should be readable and usable under these conditions.
+2. A business posts multiple surplus offers with high-resolution photos. The server is handling a large volume of data, and the app needs to handle this effectively.
+3. A user who speaks a different language from the default app language tries to use the app. The app should adapt to different languages and regional settings.
+4. A user logs in to the app using their credentials. The app should securely authenticate and authorize users, ensuring that they only have access to their own data and features.
+5. A user interacts with the app on a device with a high-resolution screen. The app’s interface should adjust to different screen sizes and orientations.
+6. The app experiences a sudden increase in user traffic during a special promotion. The backend should handle the increased load without performance degradation.
