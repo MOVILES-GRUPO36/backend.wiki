@@ -6,7 +6,7 @@ Note: This will be evaluated in the Wiki.
 
 Describe your problem using the 12 PAS structure.
 Note: This will be evaluated in the Wiki.
-- [ ] Write the description.
+- [x] At least 12 PAS for the group of 6. **Sara Benavides Mora**
 
 Provide a Context Canvas for your solution.
 Note: Include all content specified on the MS3-O1 template.
@@ -42,11 +42,13 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 
 ## Description of the problem
 
-### Selected problem and solution
+### Selected problem
 
 Our city faces several critical challenges that require urgent attention. One of the foremost issues is ensuring that everyone has access to nutritious and affordable food. Despite advances in agricultural technology and food distribution, many residents still struggle to access healthy meals within their budget. Also, there is a significant problem with pollution caused by excessive food waste, which not only impacts the environment but also represents a missed opportunity to provide sustenance to those in need.
 
 Addressing these issues involves raising awareness about the inequities in food access and the environmental consequences of our current food production system. The way we produce, distribute, and consume food has dramatically huge effects on both our health and the planet. Therefore, it is crucial to adopt strategies that tackle these challenges holistically.
+
+### Proposed solution
 
 One innovative solution to these problems is the app 5 pa' las 12, which specifically targets the issue of food waste. The app serves as a bridge between consumers and businesses that have surplus food. Through the platform, users can purchase unsold food at a reduced price. This approach has several benefits like:
 
@@ -81,6 +83,22 @@ Charge a yearly administrative fee to partners, including restaurants, cafes, an
 The annual administrative fee offers several benefits. It creates a stable and predictable revenue stream for the app, which aids in financial planning and stability. By charging a yearly fee, we encourage businesses to commit to using the platform long-term, helping to build stronger and more reliable partnerships. Additionally, the fee supports the app’s operational costs, such as platform maintenance, customer support, and other essential administrative functions.
 
 ## PAS
+
+| **#** | **Problem**                                                                                     | **Alternative**                                                                                                                  | **Solution**                                                                                                                            |
+|---|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Consumers want to enjoy delicious meals from their favorite restaurants, but eating out regularly can get expensive, and many are concerned about the issue of food waste. | They try to find discounts or deals online, but these are often inconsistent, and they still end up paying full price most of the time. Additionally, it’s challenging to know which places have surplus food that might go to waste. | A platform can allow users to buy surplus food from local restaurants at a reduced price. By providing access to available, affordable meals nearby, this solution helps users save money and reduce food waste. |
+| 2 | Many people are looking for ways to save money on meals, but regular-priced food options can strain their budgets. At the same time, they feel uncomfortable knowing that perfectly good food is often wasted. | To save money, individuals may resort to cooking at home or buying cheaper, less healthy options, as finding consistent, affordable meals from restaurants can be difficult. | A service can connect users with local restaurants and grocery stores that offer unsold food at lower prices. This would provide access to healthy, delicious meals while also supporting businesses and minimizing food waste. |
+| 3 | Environmentally conscious consumers want to reduce their food waste footprint but struggle to find effective ways to do so in their everyday lives. | They make efforts to eat leftovers and make sustainable choices, but still feel discouraged when they see restaurants and grocery stores throwing away fresh food. | An initiative could offer a way for consumers to purchase surplus food from local eateries and markets at discounted rates. This approach would allow individuals to enjoy quality meals, save money, and contribute to reducing food waste in their communities. |
+| 4 | People want to support local businesses, but often find it challenging to do so due to higher costs and lack of convenience compared to large chains. | They end up shopping at bigger, more convenient stores, even though they prefer to support smaller, local businesses that may not have the same promotional reach. | A system can be implemented that highlights local businesses with surplus food offerings at discounted rates, encouraging consumers to shop locally while saving money and helping to reduce food waste. |
+| 5 | Individuals are seeking more sustainable lifestyle choices, including reducing their environmental impact, but they struggle to find practical, everyday ways to make a difference. | They might participate in occasional sustainability initiatives but feel disconnected from consistent, impactful actions that they can incorporate into their daily routines. | A solution can provide easy access to purchasing surplus food, which not only saves money but also offers a simple, effective way for individuals to contribute to sustainability and reduce their carbon footprint. |
+| 6 | Celiacs and vegans often have limited dining options and find it difficult to access affordable, suitable meals outside their homes. | They may end up preparing most of their meals at home due to the high cost or lack of availability of gluten-free or vegan options at restaurants, missing out on variety and convenience. | A platform could specifically highlight surplus gluten-free and vegan food from local eateries, making it easier for celiacs and vegans to find affordable, delicious, and safe meal options while also reducing food waste. |
+| 7 | Restaurants often struggle to predict which food items will remain unsold, leading to either excess or waste. | Staff manually assess surplus at the end of each day, often resulting in inaccurate predictions and potential waste. | Implment a data-driven approach within the app that helps restaurants predict surplus patterns, allowing them to optimize inventory management and reduce waste. |
+| 8 | Consumers are unaware of the best times to find discounted or free food deals. | Users rely on chance or sporadic visits to find deals, often missing out on opportunities to save money and reduce waste. | The app can send real-time notifications to users about available discounts or free food offers, helping them stay informed and take advantage of timely deals. |
+| 9 | Managing and listing surplus food can be a time-consuming task for restaurant staff, leading to potential disinterest in using the platform. | Restaurants may choose not to list their surplus food due to the time and effort required, opting instead to discard unsold items. | Automate the listing process within the app, enabling restaurants to quickly and easily upload surplus items with minimal effort, encouraging more participation. |
+| 10 | Consumers might have concerns about the freshness and safety of leftover food, which could deter them from using the app. | Potential customers may avoid purchasing surplus food due to fears about its quality, opting to buy from traditional sources instead. | Include a feature in the app where restaurants can provide detailed descriptions and freshness indicators for each item, enhancing transparency and building consumer trust. |
+| 11 | Some consumers prefer to support local businesses but find it challenging to discover and access affordable options. | They might shop at larger chains due to convenience, even though they would like to support smaller, local businesses. | The app can highlight local businesses offering surplus food at discounted rates, making it easier for consumers to find and support their community’s eateries while saving money. |
+| 12 | Existing food waste apps do not offer a solution for unsold items at the end of the day, leading to potential waste even after discounts. | Continue with the current model, where unsold items are either discarded or donated without consumer engagement. | Introduce a unique feature in the app that allows unsold items to be offered for free within a limited time frame at the end of the day, ensuring no food goes to waste and attracting more users. |
+
 
 ## Context Canvas
 
