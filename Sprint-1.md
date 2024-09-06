@@ -10,7 +10,7 @@ Note: This will be evaluated in the Wiki.
 
 Provide a Context Canvas for your solution.
 Note: Include all content specified on the MS3-O1 template.
-- [ ] Complete the Context Canvas. **Santiago R**
+- [x] Complete the Context Canvas. **Santiago R**
 
 Describe 3 perspective personas for your problem.
 Note: Each persona description should include at least the template provided by the course. This will be evaluated in the Wiki.
