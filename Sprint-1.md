@@ -46,7 +46,7 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 
 ## Context Canvas
 
-![concanvasMS4 drawio](https://github.com/user-attachments/assets/037e1725-7b75-410b-998b-1d327ae99b0c)
+![concanvasMS4 drawio](https://github.com/user-attachments/assets/7bf94d36-edb8-4d9e-b204-7cc23e43f6da)
 
 ## Personas
 
