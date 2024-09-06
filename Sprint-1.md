@@ -40,15 +40,13 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 
 ***
 
-## Description of the problem
-
-### Selected problem
+## Selected problem
 
 Our city faces several critical challenges that require urgent attention. One of the foremost issues is ensuring that everyone has access to nutritious and affordable food. Despite advances in agricultural technology and food distribution, many residents still struggle to access healthy meals within their budget. Also, there is a significant problem with pollution caused by excessive food waste, which not only impacts the environment but also represents a missed opportunity to provide sustenance to those in need.
 
 Addressing these issues involves raising awareness about the inequities in food access and the environmental consequences of our current food production system. The way we produce, distribute, and consume food has dramatically huge effects on both our health and the planet. Therefore, it is crucial to adopt strategies that tackle these challenges holistically.
 
-### Proposed solution
+## Proposed solution
 
 One innovative solution to these problems is the app 5 pa' las 12, which specifically targets the issue of food waste. The app serves as a bridge between consumers and businesses that have surplus food. Through the platform, users can purchase unsold food at a reduced price. This approach has several benefits like:
 
@@ -62,7 +60,7 @@ One innovative solution to these problems is the app 5 pa' las 12, which specifi
 
 By tackling food waste and promoting a more equitable and sustainable food system, 5 pa' las 12 makes a difference on the way we use food surplus, social inequality and environmental protection.
 
-### Revenue model
+## Revenue model
 
 #### 1. Fixed Order-Based Fee
 Charge a fixed fee for each order placed through the app. This fee is calculated as a percentage of the total value of the food sold in each transaction. The fixed fee structure provides a predictable and straightforward pricing model for both the app and its users.
@@ -105,6 +103,16 @@ The annual administrative fee offers several benefits. It creates a stable and p
 ![concanvasMS4 drawio](https://github.com/user-attachments/assets/7bf94d36-edb8-4d9e-b204-7cc23e43f6da)
 
 ## Personas
+
+### 4 Prospective Personas
+
+![persona drawio](https://github.com/user-attachments/assets/e963d3c0-19ec-4e68-a1a5-fff9f38eadc0)
+
+![persona1 (1)](https://github.com/user-attachments/assets/13e6d1c9-267e-4d63-9090-7c3693b78086)
+
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/9532d78b-1cc5-47ff-8263-37694e9a3a2e)
+
+![Persona1 drawio](https://github.com/user-attachments/assets/3c15967f-d32b-4551-a3a2-7893b3deb8f2)
 
 ## Empathy Maps
 
