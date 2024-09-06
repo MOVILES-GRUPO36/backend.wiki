@@ -35,7 +35,8 @@ Note: Use the book’s framework (user action, system response, and execution co
 
 Provide 12 quality scenarios for your solution.
 Note: Use the book’s framework (scenario name, quality attributes, app status and context, changes in the context, and system reaction). This will be evaluated in the Wiki.
-- [ ] Create 12 quality scenarios. **Santiago R**
+- [ ] Create 6 quality scenarios. **Santiago R**
+- [ ] Create 6 quality scenarios. **Sebastián**
 
 ***
 
