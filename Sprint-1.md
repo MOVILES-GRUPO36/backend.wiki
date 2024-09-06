@@ -14,11 +14,11 @@ Note: Include all content specified on the MS3-O1 template.
 
 Describe 3 perspective personas for your problem.
 Note: Each persona description should include at least the template provided by the course. This will be evaluated in the Wiki.
-- [ ] Write descriptions for 3 personas.
+- [x] Write descriptions for 3 personas.
 
 Describe 4 empathy maps for your problem.
 Note: Include answers for the Thinks, Sees, Feels, and Does sections relating to the chosen problems. This will be evaluated in the Wiki.
-- [ ] Create 4 empathy maps.
+- [x] Create 4 empathy maps. **each one of us created an empathy map**
 
 Provide a total of 14 business questions.
 Note: This will be evaluated in the Wiki.
@@ -118,7 +118,19 @@ The annual administrative fee offers several benefits. It creates a stable and p
 
 ![Analytics persona drawio (2)](https://github.com/user-attachments/assets/163b06a2-7bf6-4e1a-9060-4e50794d7a41)
 
-## Empathy Maps
+## 6 Empathy Maps
+
+![Empathy map de dueño de restaurante_2024-08-23_20-56-18](https://github.com/user-attachments/assets/3b3b7d8a-24e9-4eef-86a4-6c2b7f08ce76)
+
+![college student_2024-08-23_20-55-11](https://github.com/user-attachments/assets/2e744ec9-e8f4-450d-8bfe-8b617b0efae4)
+
+![Untitled_2024-08-24_04-11-34](https://github.com/user-attachments/assets/dc54d6b7-bad7-4430-8261-807087759e21)
+
+![Screen Shot 2024-08-23 at 7 04 55 PM](https://github.com/user-attachments/assets/c4345781-4e43-42a9-acc3-76057cdc59a8)
+
+![Untitled_2024-08-24_04-01-40](https://github.com/user-attachments/assets/b70fac15-2a41-443f-9227-d8cca4c03dbc)
+
+![Untitled_2024-08-24_04-25-16](https://github.com/user-attachments/assets/914216d1-771f-434c-bd0a-ced5f6c95790)
 
 ## Business Questions
 
