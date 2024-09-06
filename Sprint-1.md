@@ -114,6 +114,10 @@ The annual administrative fee offers several benefits. It creates a stable and p
 
 ![Persona1 drawio](https://github.com/user-attachments/assets/3c15967f-d32b-4551-a3a2-7893b3deb8f2)
 
+### Analytics Persona
+
+![Analytics persona drawio (2)](https://github.com/user-attachments/assets/163b06a2-7bf6-4e1a-9060-4e50794d7a41)
+
 ## Empathy Maps
 
 ## Business Questions
