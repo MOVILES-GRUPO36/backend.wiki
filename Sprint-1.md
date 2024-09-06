@@ -46,6 +46,8 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 
 ## Context Canvas
 
+![concanvasMS4 drawio](https://github.com/user-attachments/assets/037e1725-7b75-410b-998b-1d327ae99b0c)
+
 ## Personas
 
 ## Empathy Maps
@@ -57,4 +59,3 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 ## Functional Scenarios
 
 ## Quality Scenarios
-
