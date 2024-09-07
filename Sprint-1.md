@@ -22,7 +22,7 @@ Note: Include answers for the Thinks, Sees, Feels, and Does sections relating to
 
 Provide a total of 14 business questions.
 Note: This will be evaluated in the Wiki.
-- [ ] Write 14 business questions. **(missing one for type 3, one for type 4 and one for type 5)**
+- [x] Write 14 business questions. **Santiago Gelvez y Sara Benavides**
 
 Provide a VD Map for your solution.
 Note: The VD Map must display all 14 business questions, and the data sources used must be obtainable through the designed solution or are publicly available. This will be evaluated in the Wiki.
@@ -172,15 +172,19 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 
 * **Which is the least used feature by businesses?** This question focuses on identifying the features that businesses, such as participating restaurants or stores, use the least. Knowing this can help the business decide whether these features should be improved, promoted, or removed, depending on their relevance to the overall service and business objectives.
 
-How often do businesses utilize promotional tools (like send alerts with limited free food) within the app? This question examines the frequency with which businesses use in-app promotional features. Insights from this data can guide decisions on whether to introduce new promotional tools or adjust existing ones to better meet business needs.
+* **How often do businesses utilize promotional tools (like send alerts with limited free food) within the app?** This question examines the frequency with which businesses use in-app promotional features. Insights from this data can guide decisions on whether to introduce new promotional tools or adjust existing ones to better meet business needs.
 
 ### Type 4
 
 * **What are the most popular products amongst users?**  If a particular type of product is consistently popular on the app, manufacturers and food producers can develop or adjust their offerings to align with these preferences. Furthermore, brands can make marketing strategies based on the popularity of certain products.
+
 * **What type of restaurants/markets are joining our app?** Companies can use this data to understand which segments of the food service industry are growing in popularity within the app's ecosystem, or which cuisines are more popular amongst the "sustainable" community. Then, businesses that cater to these niches and expand their presence in these areas.
 
 ### Type 5 or Type *
+
 * **What are the top 3 drop-off points?** This means instances when users disengage, either by abandoning a task midway or closing the app. We could improve these drop-off points by making the app more intuitive and easy-going for new users. (Type 1 and 2)
+
+* **What impact does app stability (e.g., crash rate) have on the usage of specific features, and should these features be updated or removed based on user behavior?** This question combines insights from app performance (Type 1) with feature analysis (Type 3) to guide feature updates. If certain features are associated with higher crash rates, it could negatively affect user engagement and overall satisfaction. By analyzing this relationship, the business can determine whether these features need to be optimized for better performance or if they should be removed altogether if they are not crucial to the app's functionality.
 
 ## VD Map
 
