@@ -190,6 +190,8 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 * **What impact does app stability (e.g., crash rate) have on the usage of specific features, and should these features be updated or removed based on user behavior?** This question combines insights from app performance (Type 1) with feature analysis (Type 3) to guide feature updates. If certain features are associated with higher crash rates, it could negatively affect user engagement and overall satisfaction. By analyzing this relationship, the business can determine whether these features need to be optimized for better performance or if they should be removed altogether if they are not crucial to the app's functionality.
 
 ## VD Map
+![VD drawio](https://github.com/user-attachments/assets/0d91468e-00f5-4801-80ac-bc272ed7cf7f)
+
 
 ## Functional Scenarios
 1. As a college student with a tight budget, I want to browse for surplus food options around my neighborhood, so that I can find a nutritious dinner I can afford. It's 6 PM, and I just finished studying. I open the app and see a list of nearby restaurants offering surplus meals. One local café has three unsold salads for $3 each, available for pick-up until 8 PM. I choose a salad and proceed to purchase it.
