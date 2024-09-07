@@ -31,7 +31,7 @@ Note: The VD Map must display all 14 business questions, and the data sources us
 Provide 12 functional scenarios for your solution.
 Note: Use the book’s framework (user action, system response, and execution context). This will be evaluated in the Wiki.
 - [x] Create 6 functional scenarios. **Juan José**
-- [ ] Create 6 functional scenarios. **Santiago G**
+- [x] Create 6 functional scenarios. **Santiago G**
 
 Provide 12 quality scenarios for your solution.
 Note: Use the book’s framework (scenario name, quality attributes, app status and context, changes in the context, and system reaction). This will be evaluated in the Wiki.
