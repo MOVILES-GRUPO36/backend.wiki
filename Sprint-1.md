@@ -39,7 +39,7 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 - [ ] Create 6 quality scenarios. **Sebastián**
 
 Video of the ethical component.
-[ ] Add youtube link. **Everyone**
+- [ ] Add youtube link. **Everyone**
 
 ***
 
