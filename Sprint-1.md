@@ -204,6 +204,17 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 
 6. As a thrifty shopper looking for last-minute deals, I want to be notified when food is about to expire, so that I can snag a deal before it's gone. It’s 8:30 PM, and I receive a notification that a nearby deli has discounted their remaining items by 50% because they close at 9 PM. I quickly check the app, see a discounted soup and sandwich combo for $4, and purchase it to pick up before the store closes.
 
+7. As a health-conscious vegan, I want to filter my search to find surplus plant-based meals, so that I can eat sustainably without compromising my diet. It’s 1 PM, and I’m at work looking for a vegan lunch. I open the app, apply the vegan filter, and see that a nearby vegan bistro has leftover grain bowls for $5. I purchase one and go to pick it up.
+
+8. As a single parent on a tight schedule, I want to pre-order a surprise meal for dinner the next day, so that I can plan ahead and save time. I browse the app and find that a restaurant is offering surprise boxes for next-day pick-up. I pre-order one for $6 and schedule my pick-up for after work at 5:30 PM the following day.
+
+9. As a loyal customer who loves discovering deals, I want to like my favorite businesses on the app, so that I can receive notifications when they offer new discounts or free food. I just received a Pan de la abuela that I found pretty delicious. I proceed to like the bakery on the app so I get notified anytime they have new deals or free food.
+
+10. As a thrifty shopper, I want to act quickly when I get a discount notification, so that I can secure the best deals before they run out. It’s 3 PM, and I receive a notification that a nearby deli is offering a 50% discount on their remaining sandwiches. I open the app immediately, find the discounted item in their listing, and purchase a turkey sandwich for $2. I quickly get a confirmation and head over to pick it up.
+
+11. As a cautious buyer who prefers fresh food, I want to make sure the items I purchase are fresh, so that I feel confident about the quality of my purchase. It’s 4:30 PM, and I’m considering buying a croissant listed at a 50% discount, but I’m unsure because croissants tend to get stale quickly. However, I check the product description and see that the croissant was baked this morning. This reassures me, so I proceed to buy it for $1.
+
+12. As a customer looking for end-of-day bargains, I want to know when food becomes free, so that I can take advantage of any leftover items that weren’t sold. It’s 8 PM, and I notice that a bakery near my house still has some unsold items after all the discounts have been applied. The app informs me that these leftover croissants will become free in 30 minutes if no one buys them. I set a reminder and, by 8:30 PM, I claim two croissants for free, reducing waste and saving money.
 
 ## Quality Scenarios
 
