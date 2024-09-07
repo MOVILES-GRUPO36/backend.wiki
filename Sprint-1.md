@@ -214,7 +214,7 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 5. A user interacts with the app on a device with a high-resolution screen. The app’s interface should adjust to different screen sizes and orientations.
 6. The app experiences a sudden increase in user traffic during a special promotion. The backend should handle the increased load without performance degradation.
 7. A user is in an area with poor or intermittent internet connection. The app should gracefully handle the loss of connectivity, allowing the user to continue browsing or notifying them when connection is restored.
-8. A user makes a purchase through the app using their credit card or a payment service. The app should ensure secure transactions and protect users' payment information in compliance with security standards.
+8. A user makes a purchase through the app using their credit card or a payment service. The app should ensure secure transactions and protect users payment information in compliance with security standards.
 9. A user receives notifications about time-sensitive food offers. The app should deliver push notifications reliably and on time, even if the app is running in the background or the phone is in energy-saving mode.
 10. A user logs into the app from multiple devices. The app should synchronize their preferences, history, and active orders seamlessly across all devices in real time. 
 11. A user with a visual impairment uses the app. The app should provide support for screen readers and offer features like adjustable text size and color contrast for an accessible user experience.
