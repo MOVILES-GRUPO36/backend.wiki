@@ -38,6 +38,9 @@ Note: Use the book’s framework (scenario name, quality attributes, app status 
 - [x] Create 6 quality scenarios. **Santiago R**
 - [ ] Create 6 quality scenarios. **Sebastián**
 
+Video of the ethical component.
+[ ] Add youtube link. **Everyone**
+
 ***
 
 ## Selected problem
@@ -210,3 +213,5 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 4. A user logs in to the app using their credentials. The app should securely authenticate and authorize users, ensuring that they only have access to their own data and features.
 5. A user interacts with the app on a device with a high-resolution screen. The app’s interface should adjust to different screen sizes and orientations.
 6. The app experiences a sudden increase in user traffic during a special promotion. The backend should handle the increased load without performance degradation.
+
+** Ethical component
