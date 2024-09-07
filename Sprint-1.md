@@ -22,7 +22,7 @@ Note: Include answers for the Thinks, Sees, Feels, and Does sections relating to
 
 Provide a total of 14 business questions.
 Note: This will be evaluated in the Wiki.
-- [ ] Write 14 business questions. **(missing one for type 1, one for type 3, one for type 4 and one for type 5)**
+- [ ] Write 14 business questions. **(missing one for type 3, one for type 4 and one for type 5)**
 
 Provide a VD Map for your solution.
 Note: The VD Map must display all 14 business questions, and the data sources used must be obtainable through the designed solution or are publicly available. This will be evaluated in the Wiki.
@@ -150,7 +150,9 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 
 ### Type 1
 
-* **What is the distribution of Time To First Purchase(TTFP)?**  TTFP is the amount of time it takes for a user to make their first purchase after installing the app. Since the app's revenue stream revolves around users buying food, it is crucial that new users start purchasing rapidly. This metric would help determine strategies to accelerate TTFP.
+* **What is the average app crash rate during peak usage hours?** This question helps to understand how stable the app is when there is a higher number of active users.
+
+* **How long does it take to load the list of available food items after opening the app, and does this time vary significantly by device?** This question relates to the app's performance and how it may vary depending on the device, a crucial aspect for ensuring a smooth user experience.
 
 ### Type 2
 
