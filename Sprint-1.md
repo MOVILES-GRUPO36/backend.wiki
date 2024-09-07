@@ -234,3 +234,5 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 12. A business partner updates their surplus food offers frequently throughout the day. The app should be able to reflect these changes in real time without lag or errors, ensuring up-to-date listings for all users.
 
 ** Ethical component
+
+[Ethical Video](https://youtu.be/Nbv37fZBjI8)
