@@ -157,15 +157,22 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 ### Type 2
 
 * **Which are the closest businesses to the user?** This directly improves user experience because close businesses means less time to acquire the food. This would be specific to each user.
+
 * **Which incentives could be offered to re-engage inactive users?** Offering discounts or personalized offers based on past purchases could help re-engage users.
+
 * **What factors influence repeat purchases?** Is it price? Food Quality? Purchasing hours? The more we understand this, the better. We could adjust those factors so users repeat purchases even more.
+
 * **How does the business rating correlate with its sales?** This question is focused on improving businesses as users' experiences. Answers to this question could help businesses with their issues (maybe quality, service hours, service).
 
 ### Type 3
 
-* **Which is the most used feature by users?** This question is pretty straightforward.
-* **Which is the least used feature by users?** This question is pretty straightforward.
-* **Which is the least used feature by businesses?** This question is pretty straightforward. This 3 questions could help improve/modify/delete those features.
+* **Which is the most used feature by users?** This question helps the business identify the features that are most popular among users. Understanding which features are most used can guide decisions on which aspects of the app to focus on for further development or enhancement, ensuring that resources are allocated to the features that provide the most value to users.
+
+* **Which is the least used feature by users?** This question aims to identify the features that users rarely engage with. By recognizing the least used features, the business can consider removing them, improving them, or rethinking their design to better align with user needs and expectations.
+
+* **Which is the least used feature by businesses?** This question focuses on identifying the features that businesses, such as participating restaurants or stores, use the least. Knowing this can help the business decide whether these features should be improved, promoted, or removed, depending on their relevance to the overall service and business objectives.
+
+How often do businesses utilize promotional tools (like send alerts with limited free food) within the app? This question examines the frequency with which businesses use in-app promotional features. Insights from this data can guide decisions on whether to introduce new promotional tools or adjust existing ones to better meet business needs.
 
 ### Type 4
 
