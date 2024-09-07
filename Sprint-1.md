@@ -26,7 +26,7 @@ Note: This will be evaluated in the Wiki.
 
 Provide a VD Map for your solution.
 Note: The VD Map must display all 14 business questions, and the data sources used must be obtainable through the designed solution or are publicly available. This will be evaluated in the Wiki.
-- [ ] Create the VD Map. **Sebastián**
+- [x] Create the VD Map. **Sebastián**
 
 Provide 12 functional scenarios for your solution.
 Note: Use the book’s framework (user action, system response, and execution context). This will be evaluated in the Wiki.
@@ -36,10 +36,10 @@ Note: Use the book’s framework (user action, system response, and execution co
 Provide 12 quality scenarios for your solution.
 Note: Use the book’s framework (scenario name, quality attributes, app status and context, changes in the context, and system reaction). This will be evaluated in the Wiki.
 - [x] Create 6 quality scenarios. **Santiago R**
-- [ ] Create 6 quality scenarios. **Sebastián**
+- [x] Create 6 quality scenarios. **Sebastián**
 
 Video of the ethical component.
-- [ ] Add youtube link. **Everyone**
+- [x] Add youtube link. **Everyone**
 
 ***
 
@@ -233,6 +233,6 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 11. A user with a visual impairment uses the app. The app should provide support for screen readers and offer features like adjustable text size and color contrast for an accessible user experience.
 12. A business partner updates their surplus food offers frequently throughout the day. The app should be able to reflect these changes in real time without lag or errors, ensuring up-to-date listings for all users.
 
-** Ethical component
+## Ethical component
 
 [Ethical Video](https://youtu.be/Nbv37fZBjI8)
