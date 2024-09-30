@@ -3,7 +3,7 @@
 
 
 ## AD  implementation  and  Argument
-![Deploy drawio](https://github.com/user-attachments/assets/64828490-c3b4-41e6-90cc-5a7e1db48b33)
+![Deploy drawio](https://github.com/user-attachments/assets/99813d8d-7463-4289-86fb-b70a618db6c1)
 
 5 pa las 12 Architecture
 
@@ -56,7 +56,7 @@ Notification Service
 * Pattern Applied: Observer Pattern.
 * Observes events within backend services (like new offers or order updates) and notifies subscribed users via push notifications, ensuring real-time updates.
 
-Firebase
+Data Source
 
 SQL Database
 * Stores structured data such as user profiles, orders, and restaurant information.
