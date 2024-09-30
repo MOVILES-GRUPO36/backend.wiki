@@ -7,12 +7,14 @@
 
 5 pa las 12 Architecture
 
+
 MVVM Pattern
 View Layer
 * UI Components: Buttons, lists, text fields, images.
     * Visual elements for user interaction, displaying data like food offers and capturing user inputs.
 * Event Handlers: onClick(), onSubmit().
     * Respond to user actions and notify the ViewModel of events like button clicks or form submissions.
+
 ViewModel Layer
 * Observable Properties: Offers, user profiles.
     * Hold data that the View binds to; updates automatically reflect in the UI.
@@ -20,6 +22,7 @@ ViewModel Layer
     * Handle user-initiated actions, invoking Model operations and updating observable properties.
 * State Management: Loading and error states.
     * Manage UI feedback by indicating processes like data fetching or displaying error messages.
+
 Model Layer
 * Business Logic: Filtering offers, calculating prices.
     * Process data according to business rules before it's used by the ViewModel.
@@ -32,22 +35,24 @@ API Gateway
 * Serves as a single entry point for client requests, simplifying interactions with multiple backend services (Authentication, Order, Restaurant, Notification).
 
 Backend Services
+
 Authentication Service
 * Pattern Applied: Singleton Pattern.
 * Manages user authentication and session management, ensuring a single, consistent authentication point throughout the application.
+
 Order Service
 * Patterns Applied: Repository and Factory Patterns.
     * Repository Pattern: Abstracts data access for orders.
     * Factory Pattern: Dynamically creates different types of order objects (e.g., pickup, delivery).
 * Handles all order-related operations, including creation, updating, and retrieval.
+
 Restaurant Service
 * Patterns Applied: Repository and Factory Patterns.
     * Repository Pattern: Manages data access for restaurants and offers.
     * Factory Pattern: Creates FoodOffer objects based on criteria like restaurant type.
-    * Manages restaurant data and available food offers.
+* Manages restaurant data and available food offers.
 
 Notification Service
-
 * Pattern Applied: Observer Pattern.
 * Observes events within backend services (like new offers or order updates) and notifies subscribed users via push notifications, ensuring real-time updates.
 
@@ -67,6 +72,3 @@ Patterns Applied
 * Singleton Pattern ensures consistent authentication handling.
 * Repository and Factory Patterns in backend services promote clean code and flexibility.
 * Observer Pattern in the Notification Service enhances user experience with real-time updates.
-
-
-
