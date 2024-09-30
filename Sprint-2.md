@@ -4,7 +4,9 @@
 
 ## AD  implementation  and  Argument
 ![Deploy drawio](https://github.com/user-attachments/assets/64828490-c3b4-41e6-90cc-5a7e1db48b33)
+
 5 pa las 12 Architecture
+
 MVVM Pattern
 View Layer
 * UI Components: Buttons, lists, text fields, images.
@@ -42,18 +44,23 @@ Restaurant Service
 * Patterns Applied: Repository and Factory Patterns.
     * Repository Pattern: Manages data access for restaurants and offers.
     * Factory Pattern: Creates FoodOffer objects based on criteria like restaurant type.
-* Manages restaurant data and available food offers.
+    * Manages restaurant data and available food offers.
+
 Notification Service
+
 * Pattern Applied: Observer Pattern.
 * Observes events within backend services (like new offers or order updates) and notifies subscribed users via push notifications, ensuring real-time updates.
 
 Firebase
+
 SQL Database
 * Stores structured data such as user profiles, orders, and restaurant information.
 * Accessed Via: Repository Pattern in backend services to abstract and manage database interactions.
+
 Media Assets
 * Stores images and media files used in the application (e.g., food images, restaurant logos).
 * Backend services handle media uploads and retrievals, providing media content to the mobile client.
+
 Patterns Applied
 * MVVM organizes the client-side architecture, enhancing maintainability and scalability.
 * Facade Pattern in the API Gateway simplifies client-backend communication.
