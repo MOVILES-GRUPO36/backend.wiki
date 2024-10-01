@@ -71,4 +71,4 @@ Patterns Applied
 * Facade Pattern in the API Gateway simplifies client-backend communication.
 * Singleton Pattern ensures consistent authentication handling.
 * Repository and Factory Patterns in backend services promote clean code and flexibility.
-* Observer Pattern in the Notification Service enhances user experience with real-time updates.
+* Observer Pattern in the Notification Service enhances user experience with real-time updates
