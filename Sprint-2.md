@@ -3,6 +3,7 @@
 ## AP
 
 ![AnalyticsPipeline drawio](https://github.com/user-attachments/assets/f2a5ea42-0665-4dec-aa23-576c0ec65edc)
+
 We show the design of our Analytics Pipeline divided by layers and an explanation of the data we will take into consideration for the attaining of information, processing and presentation to display data insights about it.
 
 ## AD  implementation  and  Argument
