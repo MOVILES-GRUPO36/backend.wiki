@@ -1,12 +1,12 @@
 ## BQs
 
-## AP
+## Analytics Pipeline (AP)
 
 ![AnalyticsPipeline drawio](https://github.com/user-attachments/assets/f2a5ea42-0665-4dec-aa23-576c0ec65edc)
 
 We show the design of our Analytics Pipeline divided by layers and an explanation of the data we will take into consideration for the attaining of information, processing and presentation to display data insights about it.
 
-## AD  implementation  and  Argument
+## Architectural Design (AD) implementation  and  Argument
 ![Deploy drawio](https://github.com/user-attachments/assets/99813d8d-7463-4289-86fb-b70a618db6c1)
 
 5 pa las 12 Architecture
@@ -76,3 +76,6 @@ Patterns Applied
 * Singleton Pattern ensures consistent authentication handling.
 * Repository and Factory Patterns in backend services promote clean code and flexibility.
 * Observer Pattern in the Notification Service enhances user experience with real-time updates
+
+## Implemented Features (IF)
+* Authentication via FirebaseAuth Package 
