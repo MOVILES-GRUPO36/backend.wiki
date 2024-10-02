@@ -1,6 +1,8 @@
-# TASKS
+## BQs
 
+## AP
 
+![AnalyticsPipeline drawio](https://github.com/user-attachments/assets/f2a5ea42-0665-4dec-aa23-576c0ec65edc)
 
 ## AD  implementation  and  Argument
 ![Deploy drawio](https://github.com/user-attachments/assets/99813d8d-7463-4289-86fb-b70a618db6c1)
