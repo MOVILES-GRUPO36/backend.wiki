@@ -95,3 +95,4 @@ Patterns Applied
 * Displaying a map that shows where are the restaurants localized around the user (Sensor) (Smart Feature) (External-Services)
 ![image](https://github.com/user-attachments/assets/d1e13103-170b-47c8-82f5-6731e1a2143c)
 
+## Ethics component
