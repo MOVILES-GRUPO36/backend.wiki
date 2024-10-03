@@ -54,7 +54,7 @@ This color palette works harmoniously to convey a message of sustainability, tru
 
 ### Fonts
 
-![image](https://github.com/user-attachments/assets/fb642496-f6c9-4645-b3d0-2c35d1816828)
+![image](https://github.com/user-attachments/assets/d5898231-63cf-4c02-853a-ae79d710cbd5)
 
 By choosing these fonts, the app balances a distinct visual identity with usability across both iOS and Android, ensuring consistency while enhancing the overall user experience.
 
