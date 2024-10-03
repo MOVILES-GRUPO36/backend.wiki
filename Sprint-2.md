@@ -114,3 +114,5 @@ Patterns Applied
 
 
 ## Ethics component
+
+[Youtube Video of the ethics component](https://youtu.be/4cVLHS4HI4A)
