@@ -28,6 +28,29 @@ By combining smart notifications and context-aware recommendations, "5 pa' las 1
 
 ### Colour palette
 
+![image](https://github.com/user-attachments/assets/26df1be7-d24e-49df-8917-9f437b5588e1)
+
+This color palette works harmoniously to convey a message of sustainability, trust, and simplicity, aligning with the app’s value proposition of reducing food waste while providing affordable, nutritious meals.
+
+#### 1. Fern Green 
+
+* Green is strongly associated with nature, sustainability, and health, which aligns perfectly with "5 pa' las 12's" mission to reduce food waste and promote eco-friendly practices.
+
+* Fern green offers a calm, natural feel, reinforcing the idea of environmental consciousness and healthy, fresh food. It's a subtle yet powerful reminder of the app's core value—supporting a greener planet.
+
+* As a dominant color, it creates a sense of trust and calmness, encouraging users to feel positive about their impact on the environment.
+
+#### 2. TimberWolf
+
+* This soft, neutral shade complements the green without overpowering it, providing a clean and minimalistic backdrop for the app’s interface. It ensures readability and allows key elements like buttons and food listings to stand out.
+
+* Neutral colors like TimberWolf evoke feelings of simplicity and cleanliness, which are essential in creating an intuitive, user-friendly interface. It also brings a sense of balance, ensuring the interface isn't too overwhelming or cluttered.
+
+#### Walnut Brown
+
+* Walnut brown adds a touch of warmth and earthiness to the palette, reinforcing the connection to natural, organic products. It creates contrast against the softer tones of green and TimberWolf, drawing attention to important elements like calls-to-action (e.g., buttons for purchasing surplus food).
+
+* This deep brown shade evokes feelings of reliability and solidity, contributing to the overall message of trust and sustainability that "5 pa' las 12" wants to convey to both users and businesses.
 ### Fonts
 
 ### Icons
