@@ -20,10 +20,6 @@ The Context Aware System feature, using GPS to locate the closest food options t
 
 By combining smart notifications and context-aware recommendations, "5 pa' las 12" not only reduces food waste but also delivers an exceptional user experience, saving both time and money while fostering a culture of sustainability.
 
-
-## Mockups
-[5 pa las 12 Figma](https://www.figma.com/design/v03gLUmYeCJ7HIvFPosvbZ/iOS?node-id=0-1&t=NKa3H2aMuEAZb0Qc-1)
-
 ## UX/UI 
 
 ### Colour palette
@@ -87,6 +83,34 @@ In "5 pa' las 12," the images serve a functional role in enhancing the user expe
 However, the images are dynamic and will change according to the backend data and the specific restaurants that partner with our project. This ensures that the visual content remains relevant and personalized, providing users with real-time, accurate representations of the food vendors they can engage with, keeping the app visually fresh and aligned with the evolving nature of the platform.
 
 ### UI Prototype
+
+The complete UI prototype is in [5 pa las 12 Figma](https://www.figma.com/design/v03gLUmYeCJ7HIvFPosvbZ/iOS?node-id=0-1&t=NKa3H2aMuEAZb0Qc-1) but here are the main views for you to have a better understanding of our design.
+
+![image](https://github.com/user-attachments/assets/6b4dd18e-0b49-4ffe-9c06-ed3cdee074f3)
+![image](https://github.com/user-attachments/assets/0f74a41e-c544-41d4-a8df-c5da6e96df82)
+![image](https://github.com/user-attachments/assets/a2567f8c-bba4-4c5c-9d5a-52d2776f431e)
+![image](https://github.com/user-attachments/assets/0a4357d9-1ed9-42fd-93e9-36432f4a202a)
+![image](https://github.com/user-attachments/assets/46bc826d-51ef-427d-b86f-41df09bec498)
+
+Each page in the prototype is thoughtfully designed with user flow and ease of navigation in mind, maintaining consistency in layout and functionality across iOS and Android platforms. This comprehensive structure ensures that users can easily access and engage with all features of the app, from finding surplus food to completing transactions.
+
+The UI prototype for "5 pa' las 12" is designed to provide a seamless, intuitive user experience across all key functionalities of the app. It is detailed and includes the following pages:
+
+* **Login and Register:** These screens offer a simple, user-friendly interface, allowing quick access to the app’s features. The forms are clean and easy to navigate, encouraging smooth onboarding for new users and efficient login for returning users.
+
+* **Welcome Page:** This serves as an introductory screen, setting the tone with the app’s branding and offering a clear path to explore the app’s core features.
+
+* **Home:** The home page is the main hub where users can view available food offers. It is designed to display relevant information at a glance, with prominent visual elements representing each restaurant and its surplus food items.
+
+* **Map and Map with Pin:** These screens offer location-based food options, with the pin feature highlighting nearby restaurants with available surplus. The maps are integrated with the Context-Aware System, ensuring that users find relevant options based on their location in real-time.
+
+* **Locations and Restaurant Detail View:** These pages provide detailed information about participating restaurants, allowing users to explore their offerings, hours, and locations in a visually appealing and organized layout.
+
+* **User Profile and Modify Profile:** These sections focus on personalization, enabling users to view and edit their personal information, preferences, and saved settings. The design ensures ease of access and modification.
+
+* **Payment Methods and Addresses:** These screens allow users to manage their payment preferences and saved addresses, ensuring a smooth checkout experience when purchasing surplus food.
+
+* **Search View (Inactive and Active):** The search function is split into two states—inactive and active—to enhance user interaction. The inactive state offers suggestions or recent searches, while the active state allows users to input queries and filter results based on their preferences.
 
 ### Navigational patterns
 
