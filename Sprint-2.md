@@ -1,10 +1,14 @@
 ## BQs
 
 The business questions resolved for this sprint are:
-* Which are the closest businesses to the user?
-* What type of restaurants/markets are joining our app?
-* Which is the most used feature by users?
-* Which is the least used feature by users?
+Type 2:
+* Which are the closest businesses to the user?: The list of the restaurants allows the user to locate the closest restaurants and send this data to the database.
+Type 3:
+* Which is the most used feature by users?: Each view has a stopwatch that counts the time that the user has opened the view. This data is sent to the database to find which is the most used feature.
+* Which is the least used feature by users?: Each view has a stopwatch that counts the time that the user has opened the view. This data is sent to the database to find which is the most used feature.
+Type 4:
+* What type of restaurants/markets are joining our app?: Each restaurant that is stored in the database is categorized by some categories that describe the general facts of the restaurant. This allows us to analyze what type of restaurants/markets are joining our app.
+
 
 ## Analytics Pipeline (AP)
 
