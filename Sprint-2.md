@@ -1,5 +1,11 @@
 ## BQs
 
+The business questions resolved for this sprint are:
+* Which are the closest businesses to the user?
+* What type of restaurants/markets are joining our app?
+* Which is the most used feature by users?
+* Which is the least used feature by users?
+
 ## Analytics Pipeline (AP)
 
 ![AnalyticsPipeline drawio](https://github.com/user-attachments/assets/f2a5ea42-0665-4dec-aa23-576c0ec65edc)
@@ -79,5 +85,6 @@ Patterns Applied
 
 ## Implemented Features (IF)
 * Authentication via FirebaseAuth Package 
-* Showing the closest restaurants using the coordinates of the user (Context Aware)
+* Listing the closest restaurants using the coordinates of the user (Context Aware) (Type 2 Question) (External-Services)
+* Displaying a map that shows where are the restaurants localized around the user (Sensor) (Smart Feature) (External-Services)
 ![Screen Shot 2024-10-01 at 10 10 42 PM](https://github.com/user-attachments/assets/eaa4e142-2296-4ccb-aba4-676b84bdea42)
