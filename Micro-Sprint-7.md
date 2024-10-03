@@ -81,3 +81,38 @@ By choosing these fonts, the app balances a distinct visual identity with usabil
 ### UI Prototype
 
 ### Navigational patterns
+
+![image](https://github.com/user-attachments/assets/a560e3bf-c1b5-4f4b-bdf3-ecb3fc037df9)
+
+The navigation for "5 pa' las 12" is designed with simplicity and user experience in mind, aligning with both iOS and Android standards for mobile app navigation. By placing key actions at the bottom of the app screen, the navigation remains easily accessible, especially for one-handed use, which is critical for mobile users.
+
+#### 1. Bottom Navigation Bar
+
+* The decision to use a bottom navigation bar aligns with both iOS’s Human Interface Guidelines and Android’s Material Design system. This ensures users are familiar with the placement and functionality of key actions, reducing learning curves and enhancing ease of use.
+
+* Placing the navigation at the bottom is ergonomically optimized, allowing users to access the app’s main features with minimal effort, even on larger devices. This design pattern improves user efficiency, ensuring quick access to frequently used sections of the app.
+
+#### 2. Home Button
+
+* The home button takes users to the main dashboard, where they can quickly view available food offers. Given that this is the app’s core feature, making it accessible with one tap encourages engagement and facilitates repeat usage.
+
+* Having the home button consistently available ensures users can easily return to the central hub, reinforcing a sense of control and ease.
+
+#### 3. Search Button
+
+* The search functionality is crucial for users looking to filter food options based on specific preferences (e.g., dietary restrictions, location). Placing the search button in the bottom navigation bar ensures it is readily available, streamlining the user’s journey to find personalized, relevant content quickly.
+
+* This button allows users to efficiently explore the app, supporting a faster, goal-oriented navigation experience.
+
+#### 4. Maps Button
+
+* The maps button offers location-based services, showing nearby businesses with surplus food. By integrating this feature into the main navigation, the app leverages its Context-Aware System to provide real-time geographic insights, aligning with users’ immediate needs for proximity-based recommendations.
+
+* This ensures the feature is easy to access and encourages users to take advantage of location-aware opportunities to minimize food waste.
+
+#### 5. Profile Button
+
+* The profile button allows users to manage their personal information, preferences, and saved places. Placing this in the bottom navigation provides consistent access to personalized features without adding unnecessary complexity to the interface.
+By making the profile easily accessible, the app supports customization and user-centric experiences, encouraging long-term engagement by allowing users to modify settings to better suit their needs.
+
+* This bottom navigation pattern ensures a logical, streamlined flow through the app, aligning with user expectations on both iOS and Android. It balances accessibility, familiarity, and efficiency, enhancing the overall usability and engagement of the app.
