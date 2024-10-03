@@ -79,3 +79,5 @@ Patterns Applied
 
 ## Implemented Features (IF)
 * Authentication via FirebaseAuth Package 
+* Showing the closest restaurants using the coordinates of the user (Context Aware)
+![Screen Shot 2024-10-01 at 10 10 42 PM](https://github.com/user-attachments/assets/eaa4e142-2296-4ccb-aba4-676b84bdea42)
