@@ -89,6 +89,7 @@ The complete UI prototype is in [5 pa las 12 Figma](https://www.figma.com/design
 ![image](https://github.com/user-attachments/assets/6b4dd18e-0b49-4ffe-9c06-ed3cdee074f3)
 ![image](https://github.com/user-attachments/assets/0f74a41e-c544-41d4-a8df-c5da6e96df82)
 ![image](https://github.com/user-attachments/assets/a2567f8c-bba4-4c5c-9d5a-52d2776f431e)
+![image](https://github.com/user-attachments/assets/a8a77dc6-8453-4dc4-9e9b-666e0e7f65b3)
 ![image](https://github.com/user-attachments/assets/0a4357d9-1ed9-42fd-93e9-36432f4a202a)
 ![image](https://github.com/user-attachments/assets/46bc826d-51ef-427d-b86f-41df09bec498)
 
