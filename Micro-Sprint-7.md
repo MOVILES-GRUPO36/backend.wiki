@@ -82,7 +82,9 @@ The logo icon for "5 pa' las 12" features a Fern green (#588157) background, sym
 
 ![image](https://github.com/user-attachments/assets/4d4bc22c-ff4d-43b2-8d5f-b28f09558f17)
 
-### Ilustrations
+In "5 pa' las 12," the images serve a functional role in enhancing the user experience by visually representing the restaurants on the feed and profile sections. These images help users quickly identify available food options and locations, improving the overall navigation and appeal of the app.
+
+However, the images are dynamic and will change according to the backend data and the specific restaurants that partner with our project. This ensures that the visual content remains relevant and personalized, providing users with real-time, accurate representations of the food vendors they can engage with, keeping the app visually fresh and aligned with the evolving nature of the platform.
 
 ### UI Prototype
 
