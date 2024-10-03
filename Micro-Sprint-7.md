@@ -23,3 +23,19 @@ By combining smart notifications and context-aware recommendations, "5 pa' las 1
 
 ## Mockups
 [5 pa las 12 Figma](https://www.figma.com/design/v03gLUmYeCJ7HIvFPosvbZ/iOS?node-id=0-1&t=NKa3H2aMuEAZb0Qc-1)
+
+## UX/UI 
+
+### Colour palette
+
+### Fonts
+
+### Icons
+
+### Images
+
+### Ilustrations
+
+### UI Prototype
+
+### Navigational patterns
