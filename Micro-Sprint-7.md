@@ -46,7 +46,7 @@ This color palette works harmoniously to convey a message of sustainability, tru
 
 * Neutral colors like TimberWolf evoke feelings of simplicity and cleanliness, which are essential in creating an intuitive, user-friendly interface. It also brings a sense of balance, ensuring the interface isn't too overwhelming or cluttered.
 
-#### Walnut Brown
+#### 3. Walnut Brown
 
 * Walnut brown adds a touch of warmth and earthiness to the palette, reinforcing the connection to natural, organic products. It creates contrast against the softer tones of green and TimberWolf, drawing attention to important elements like calls-to-action (e.g., buttons for purchasing surplus food).
 
