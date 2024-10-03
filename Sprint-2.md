@@ -4,6 +4,7 @@ The business questions resolved for this sprint are:
 
 **Type 2:**
 * **Which are the closest businesses to the user?:** The list of the restaurants allows the user to locate the closest restaurants and send this data to the database.
+
 **Type 3:**
 
 * **Which is the most used feature by users?:** Each view has a stopwatch that counts the time that the user has opened the view. This data is sent to the database to find which is the most used feature.
