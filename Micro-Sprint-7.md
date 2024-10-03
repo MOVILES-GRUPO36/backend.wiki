@@ -51,7 +51,26 @@ This color palette works harmoniously to convey a message of sustainability, tru
 * Walnut brown adds a touch of warmth and earthiness to the palette, reinforcing the connection to natural, organic products. It creates contrast against the softer tones of green and TimberWolf, drawing attention to important elements like calls-to-action (e.g., buttons for purchasing surplus food).
 
 * This deep brown shade evokes feelings of reliability and solidity, contributing to the overall message of trust and sustainability that "5 pa' las 12" wants to convey to both users and businesses.
+
 ### Fonts
+
+![image](https://github.com/user-attachments/assets/fb642496-f6c9-4645-b3d0-2c35d1816828)
+
+By choosing these fonts, the app balances a distinct visual identity with usability across both iOS and Android, ensuring consistency while enhancing the overall user experience.
+
+#### 1. Facinate Inline (the one that we used in our logo)
+
+* Fascinate Inline is used for the logo due to its distinctive, decorative style that makes "5 pa' las 12" stand out. The retro and playful design captures attention, adding a unique character to the app, which aligns with its innovative and community-oriented approach.
+
+* This font was chosen to create a strong, memorable brand identity across both iOS and Android platforms, emphasizing the fun yet impactful nature of the app in reducing food waste.
+
+#### 2. Inter (General text)
+
+* Inter is a clean, modern sans-serif font widely used for digital interfaces due to its excellent readability and neutral appearance. It provides clarity for the main text, ensuring users can easily navigate and absorb information on both iOS and Android devices.
+
+* Since Inter is not the default system font for iOS (San Francisco) or Android (Roboto), it was chosen deliberately to maintain visual consistency across both platforms, ensuring that users have a cohesive experience regardless of their device.
+
+* Its simplicity and legibility make it a versatile choice for buttons, menus, and descriptions, contributing to a smooth, user-friendly interface.
 
 ### Icons
 
