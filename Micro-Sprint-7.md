@@ -72,9 +72,15 @@ By choosing these fonts, the app balances a distinct visual identity with usabil
 
 * Its simplicity and legibility make it a versatile choice for buttons, menus, and descriptions, contributing to a smooth, user-friendly interface.
 
-### Icons
+### Icon
+
+![image](https://github.com/user-attachments/assets/c9ba9fad-3dc8-4fbb-ae55-709665d3a1b1)
+
+The logo icon for "5 pa' las 12" features a Fern green (#588157) background, symbolizing sustainability and nature, aligning with the app’s mission to reduce food waste. The text "5 pa'," written in Fascinate Inline and in white, stands out sharply against the green, creating a bold, eye-catching contrast. The playful and distinctive font adds personality and approachability, making the brand memorable while conveying its innovative yet eco-friendly purpose. This combination ensures instant recognition and reflects the app’s commitment to environmental impact in a fun and engaging way.
 
 ### Images
+
+![image](https://github.com/user-attachments/assets/4d4bc22c-ff4d-43b2-8d5f-b28f09558f17)
 
 ### Ilustrations
 
