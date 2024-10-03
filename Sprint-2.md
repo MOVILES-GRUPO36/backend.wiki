@@ -95,11 +95,17 @@ Patterns Applied
 * Authentication via FirebaseAuth Package 
 
 ![image](https://github.com/user-attachments/assets/4198ebbe-7833-4f21-a138-366eb7dc5401)
+* In Android:
+<img src="https://github.com/user-attachments/assets/da179e2f-b614-49d1-965c-27197acffaad" width="400">
+
 
 * Listing the closest restaurants using the coordinates of the user (Context Aware) (Type 2 Question) (External-Services)
 
 
 ![image](https://github.com/user-attachments/assets/b647d1da-b2e4-401b-9828-9e2cd46bf374)
+* In Android:
+<img src="https://github.com/user-attachments/assets/e070de08-1f96-401b-bebb-dd32caa029e0" width="400">
+
 
 
 * Displaying a map that shows where are the restaurants localized around the user (Sensor) (Smart Feature) (External-Services)
@@ -111,6 +117,11 @@ Patterns Applied
 
 
 ![image](https://github.com/user-attachments/assets/3375a8c1-4ce0-4886-b04d-f8f750786eda)
+
+* In Android:
+![image](https://github.com/user-attachments/assets/76d48d60-1fa6-424f-92ca-d8cd058d42f2)
+<img src="https://github.com/user-attachments/assets/c6b7f69b-4a26-49dd-bc33-ddb48cdc818a" width="400">
+
 
 
 ## Ethics component
