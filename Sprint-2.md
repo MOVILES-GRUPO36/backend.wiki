@@ -89,13 +89,19 @@ Patterns Applied
 ![image](https://github.com/user-attachments/assets/4198ebbe-7833-4f21-a138-366eb7dc5401)
 
 * Listing the closest restaurants using the coordinates of the user (Context Aware) (Type 2 Question) (External-Services)
+
+
 ![image](https://github.com/user-attachments/assets/b647d1da-b2e4-401b-9828-9e2cd46bf374)
 
 
 * Displaying a map that shows where are the restaurants localized around the user (Sensor) (Smart Feature) (External-Services)
+
+
 ![image](https://github.com/user-attachments/assets/d1e13103-170b-47c8-82f5-6731e1a2143c)
 
 *The app consumes the data from a backend created with Flask from a simple JSON tree file.
+
+
 ![image](https://github.com/user-attachments/assets/3375a8c1-4ce0-4886-b04d-f8f750786eda)
 
 
