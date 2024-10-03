@@ -95,4 +95,8 @@ Patterns Applied
 * Displaying a map that shows where are the restaurants localized around the user (Sensor) (Smart Feature) (External-Services)
 ![image](https://github.com/user-attachments/assets/d1e13103-170b-47c8-82f5-6731e1a2143c)
 
+*The app consumes the data from a backend created with Flask from a simple JSON tree file.
+![image](https://github.com/user-attachments/assets/3375a8c1-4ce0-4886-b04d-f8f750786eda)
+
+
 ## Ethics component
