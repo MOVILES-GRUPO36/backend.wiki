@@ -161,7 +161,7 @@ With "5 pa' las 12", you not only save money but also actively contribute to red
 
 * **Which are the closest businesses to the user?** This directly improves user experience because close businesses means less time to acquire the food. This would be specific to each user.
 
-* **Which incentives could be offered to re-engage inactive users?** Offering discounts or personalized offers based on past purchases could help re-engage users.
+* **Is it close to the end of the business day, and are there more deals expected soon?** Notifies users of potential last-minute offers, encouraging them to check the app or stay nearby if they’re in the area.
 
 * **What factors influence repeat purchases?** Is it price? Food Quality? Purchasing hours? The more we understand this, the better. We could adjust those factors so users repeat purchases even more.
 
