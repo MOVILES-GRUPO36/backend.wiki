@@ -1,18 +1,22 @@
 # Features
-* **Map View with Restaurant Annotations**  
+* **Map View with Restaurant Annotations**  (JM)
   <img width="318" alt="Map View with restaurant annotations" src="https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed">
 
-* **Restaurant Detail View**  
+* **Restaurant Detail View**  (JM)
   <img width="318" alt="Restaurant Detail View" src="https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a">
 
-* **Edit Restaurant Products**  
+* **Edit Restaurant Products**  (JM)
   <img width="318" alt="Edit Restaurant Products" src="https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69">
 
-* **Add New Product**  
+* **Add New Product**  (JM)
   <img width="318" alt="Add new Product" src="https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0">
 
-* **Payment Methods View**  
+* **Payment Methods View**  (JM)
   <img width="318" alt="Payment Methods View" src="https://github.com/user-attachments/assets/f3b27a55-7f35-48f6-8eb5-4bdf0459d715">
+
+* **Offline Mode View** (JM)
+![Screenshot 2024-11-04 at 23 18 45](https://github.com/user-attachments/assets/2f73b6ed-9bfa-449a-a37f-6f8b776c7282)
+
 
 * **Profile View**  
   <img width="318" alt="Profile View" src="https://github.com/user-attachments/assets/800fa23e-ac03-4126-b37b-3ae2f15221ba">
@@ -76,20 +80,32 @@ This decision is justified by the need to handle intermittent connectivity grace
 
 # Strategies implemented
 
-Connectivity Strategies:
+Eventual Connectivity Strategies:
 
 * The strategy for eventual connectivity ensures that users can continue viewing and creating orders offline. Orders placed while offline are stored locally and automatically synchronized with the backend once the connection is restored, maintaining a seamless experience. (SG)
+
+*
 
 Local Storage Strategies:
 
 * Orders are saved in JSON format within the phone’s local storage. This allows quick access to the order code in case of connection loss, ensuring that users can claim their orders even offline. (SG)
 
-Multithreading Strategies:
+* In order to safeguard the functionality that can be utilized without an internet connection, we implement a view that oversees all the user-interactive features, ensuring the absence of any crashes or bugs. (JM)
+
+* Since payment methods are stored locally, this view is protected and can be accessed from the offline mode view. The user is able to delete or add new payment methods without any difficulties. (JM)
+
+Multithreading/Concurrency Strategies:
 
 * Utilize Grand Central Dispatch (GCD) to handle multithreading, where time monitoring and alerts for upcoming orders are managed on a background thread. All backend fetch operations are performed asynchronously via GCD, enhancing app responsiveness and ensuring smooth data updates without impacting the user interface (SG)
 
-Catching: 
-??????
+* Since most of the applications require connectivity, such as the map or creating a new order, it was crucial to actively monitor the device’s network connection. To ensure this, we implemented a background thread that continuously checks the connection to prevent failures and crashes. (JM)
+
+* To ensure the security of payment method data, the authentication process takes control of the main thread at the moment of user authentication. This prevents the UI from building the view before authentication, thereby safeguarding sensitive information. (JM)
+
+* Updating the cached images on the main thread is essential for smooth, reliable UI updates, as all UI-related changes must occur on the main thread in iOS. This prevents issues like visual glitches, crashes, or race conditions, ensuring that the data displayed in the interface remains synchronized with the app’s state. By limiting UI modifications to the main thread, we maintain data integrity and provide a responsive user experience. (JM)
+
+Caching strategies: 
+* To optimize resource utilization and minimize unnecessary network requests, the images from restaurants were cached within the phone’s memory. This strategy eliminates the need for the app to repeatedly request images from the image server, thereby enhancing its performance. Additionally, the cached images are not required to be downloaded during the app’s initial view creation, reducing the computational burden and improving overall efficiency. (JM)
 
 # Android
 
