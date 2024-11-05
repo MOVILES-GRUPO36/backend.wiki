@@ -1,20 +1,27 @@
-# Features
+# IOS
+## Features
 * **Map View with Restaurant Annotations**  (JM)
-  <img width="318" alt="Map View with restaurant annotations" src="https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed">
+  
+<img width="318" alt="Map View with restaurant annotations" src="https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed">
 
 * **Restaurant Detail View**  (JM)
-  <img width="318" alt="Restaurant Detail View" src="https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a">
+  
+<img width="318" alt="Restaurant Detail View" src="https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a">
 
 * **Edit Restaurant Products**  (JM)
-  <img width="318" alt="Edit Restaurant Products" src="https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69">
+  
+<img width="318" alt="Edit Restaurant Products" src="https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69">
 
 * **Add New Product**  (JM)
-  <img width="318" alt="Add new Product" src="https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0">
+  
+<img width="318" alt="Add new Product" src="https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0">
 
 * **Payment Methods View**  (JM)
-  <img width="318" alt="Payment Methods View" src="https://github.com/user-attachments/assets/f3b27a55-7f35-48f6-8eb5-4bdf0459d715">
+  
+<img width="318" alt="Payment Methods View" src="https://github.com/user-attachments/assets/f3b27a55-7f35-48f6-8eb5-4bdf0459d715">
 
 * **Offline Mode View** (JM)
+
 ![Screenshot 2024-11-04 at 23 18 45](https://github.com/user-attachments/assets/2f73b6ed-9bfa-449a-a37f-6f8b776c7282)
 
 
@@ -47,7 +54,7 @@
 <img width="331" alt="Screenshot 2024-11-04 at 8 58 48 PM" src="https://github.com/user-attachments/assets/8f9973ec-de4c-4d1c-8c1a-0b19be4ebddd">
 
 
-# Business Questions
+## Business Questions
 **Type 2:**
 
 At what time of the day is it most likely to find the most products available? **(Juan Montenegro)**
@@ -73,29 +80,29 @@ What type of restaurants/markets are joining our app? **(Santiago Rappy)**
 BQ Picture: 
 ![image](https://github.com/user-attachments/assets/7a0903c6-8b62-4ce4-ab5d-f3c14557de85)
 
-# Design solutions with eventual connectivity strategies and argue your  choices
+## Design solutions with eventual connectivity strategies and argue your  choices
 
 In designing the order management system, we prioritized resilience in connectivity to ensure users can view past orders and place new ones even during network interruptions. When a connection is lost, users can still access previously created orders from local storage, providing continuity and improving the user experience. Additionally, users can place new orders that will be temporarily stored locally and automatically synced with the backend once connectivity is restored. This approach minimizes disruptions, enhances data integrity by preventing order loss, and ensures a seamless experience, even in challenging network environments. By implementing this solution, we increase the system’s reliability and maintain user trust, as they can interact with the app without needing a constant connection.
 
 This decision is justified by the need to handle intermittent connectivity gracefully, which is common in mobile applications. Local storage not only offers a fallback mechanism but also reduces user frustration by allowing essential operations to continue offline. Furthermore, synchronizing data when the connection is reestablished prevents data loss, supports efficient data management, and enhances the overall performance of the app by reducing reliance on constant network access. This approach aligns with best practices for mobile application development, where connectivity can vary, ensuring the app remains functional in diverse user scenarios.
 
-# Strategies implemented
+## Strategies implemented
 
-Eventual Connectivity Strategies:
+**Eventual Connectivity Strategies:**
 
 * The strategy for eventual connectivity ensures that users can continue viewing and creating orders offline. Orders placed while offline are stored locally and automatically synchronized with the backend once the connection is restored, maintaining a seamless experience. (SG)
-
-*
-
-Local Storage Strategies:
-
-* Orders are saved in JSON format within the phone’s local storage. This allows quick access to the order code in case of connection loss, ensuring that users can claim their orders even offline. (SG)
 
 * In order to safeguard the functionality that can be utilized without an internet connection, we implement a view that oversees all the user-interactive features, ensuring the absence of any crashes or bugs. (JM)
 
 * Since payment methods are stored locally, this view is protected and can be accessed from the offline mode view. The user is able to delete or add new payment methods without any difficulties. (JM)
 
-Multithreading/Concurrency Strategies:
+**Local Storage Strategies:**
+
+* Orders are saved in JSON format within the phone’s local storage. This allows quick access to the order code in case of connection loss, ensuring that users can claim their orders even offline. (SG)
+
+
+
+**Multithreading/Concurrency Strategies:**
 
 * Utilize Grand Central Dispatch (GCD) to handle multithreading, where time monitoring and alerts for upcoming orders are managed on a background thread. (SG)
 
@@ -107,7 +114,7 @@ Multithreading/Concurrency Strategies:
 
 * Updating the cached images on the main thread is essential for smooth, reliable UI updates, as all UI-related changes must occur on the main thread in iOS. This prevents issues like visual glitches, crashes, or race conditions, ensuring that the data displayed in the interface remains synchronized with the app’s state. By limiting UI modifications to the main thread, we maintain data integrity and provide a responsive user experience. (JM)
 
-Caching strategies: 
+**Caching strategies: **
 * To optimize resource utilization and minimize unnecessary network requests, the images from restaurants were cached within the phone’s memory. This strategy eliminates the need for the app to repeatedly request images from the image server, thereby enhancing its performance. Additionally, the cached images are not required to be downloaded during the app’s initial view creation, reducing the computational burden and improving overall efficiency. (JM)
 
 # Android
