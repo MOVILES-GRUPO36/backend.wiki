@@ -1,23 +1,30 @@
 # Features
-* Map View with restaurant annotations
-![IMG_3862](https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed)
-* Restaurant Detail View
-![IMG_3863](https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a)
-* Edit Restaurant Products
-![IMG_3864](https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69)
-* Add new Product
-![IMG_C201A753223F-1](https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0)
-* Payment Methods View
-![IMG_1165](https://github.com/user-attachments/assets/f3b27a55-7f35-48f6-8eb5-4bdf0459d715)
-* Profile View
-![IMG_1166](https://github.com/user-attachments/assets/800fa23e-ac03-4126-b37b-3ae2f15221ba)
-* Login View
-![IMG_1169](https://github.com/user-attachments/assets/61f10408-722e-40e0-8042-248cb2ba5c72)
-* Register View 
-![IMG_1167](https://github.com/user-attachments/assets/a11c9ec3-05f2-41d0-abce-89785f6bbb8b)
-* Categories Search (SG)
+* **Map View with Restaurant Annotations**  
+  <img width="318" alt="Map View with restaurant annotations" src="https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed">
 
-<img width="318" alt="Screenshot 2024-11-04 at 8 56 19 PM" src="https://github.com/user-attachments/assets/7d132c50-299f-4f93-91c2-8c7b9132651f">
+* **Restaurant Detail View**  
+  <img width="318" alt="Restaurant Detail View" src="https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a">
+
+* **Edit Restaurant Products**  
+  <img width="318" alt="Edit Restaurant Products" src="https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69">
+
+* **Add New Product**  
+  <img width="318" alt="Add new Product" src="https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0">
+
+* **Payment Methods View**  
+  <img width="318" alt="Payment Methods View" src="https://github.com/user-attachments/assets/f3b27a55-7f35-48f6-8eb5-4bdf0459d715">
+
+* **Profile View**  
+  <img width="318" alt="Profile View" src="https://github.com/user-attachments/assets/800fa23e-ac03-4126-b37b-3ae2f15221ba">
+
+* **Login View**  
+  <img width="318" alt="Login View" src="https://github.com/user-attachments/assets/61f10408-722e-40e0-8042-248cb2ba5c72">
+
+* **Register View**  
+  <img width="318" alt="Register View" src="https://github.com/user-attachments/assets/a11c9ec3-05f2-41d0-abce-89785f6bbb8b">
+
+* **Categories Search (SG)**  
+  <img width="318" alt="Categories Search (SG)" src="https://github.com/user-attachments/assets/7d132c50-299f-4f93-91c2-8c7b9132651f">
 
 * Orders List (SG)
 
