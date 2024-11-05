@@ -76,3 +76,6 @@ Local Storage Strategies:
 Multithreading Strategies:
 
 * Utilize Grand Central Dispatch (GCD) to handle multithreading, where time monitoring and alerts for upcoming orders are managed on a background thread. All backend fetch operations are performed asynchronously via GCD, enhancing app responsiveness and ensuring smooth data updates without impacting the user interface (SG)
+
+Catching: 
+??????
