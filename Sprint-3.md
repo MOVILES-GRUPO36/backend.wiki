@@ -99,7 +99,8 @@ This decision is justified by the need to handle intermittent connectivity grace
 **Local Storage Strategies:**
 
 * Orders are saved in JSON format within the phone’s local storage. This allows quick access to the order code in case of connection loss, ensuring that users can claim their orders even offline. (SG)
-
+* Credit Card information is saved on a JSON file in a not-administrator-users hidden folder that makes it really easy to keep the information of the payment methods of people locally and securely. (SR)
+* User information saved in UserDefaults to keep the session open for the convenience of the user. A log out option was also implemented that deletes all the user data and allow the log in of other accounts in the app. (SR)
 
 
 **Multithreading/Concurrency Strategies:**
