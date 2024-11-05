@@ -16,14 +16,19 @@
 * Register View 
 ![IMG_1167](https://github.com/user-attachments/assets/a11c9ec3-05f2-41d0-abce-89785f6bbb8b)
 * Categories Search (SG)
+
 <img width="318" alt="Screenshot 2024-11-04 at 8 56 19 PM" src="https://github.com/user-attachments/assets/7d132c50-299f-4f93-91c2-8c7b9132651f">
 * Orders List (SG)
+
 <img width="331" alt="Screenshot 2024-11-04 at 8 56 31 PM" src="https://github.com/user-attachments/assets/48328a9c-0611-4d39-b7d2-811ca84683fa">
 * Create order (SG)
+
 <img width="330" alt="Screenshot 2024-11-04 at 8 57 02 PM" src="https://github.com/user-attachments/assets/4aaf520f-3a56-4a3a-a66c-f6fda17440e8">
 * Restaurant Search (SG)
+
 <img width="331" alt="Screenshot 2024-11-04 at 8 56 31 PM" src="https://github.com/user-attachments/assets/09736e7e-edac-4f98-a283-1f7eec0da0fa">
 * Restaurants List (SG)
+
 <img width="331" alt="Screenshot 2024-11-04 at 8 58 48 PM" src="https://github.com/user-attachments/assets/8f9973ec-de4c-4d1c-8c1a-0b19be4ebddd">
 
 
