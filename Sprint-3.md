@@ -62,7 +62,8 @@ What are the most popular products amongst users? **(Sebastian Gaona)**
 
 BQ Picture: 
 
-<img width="339" alt="Screenshot 2024-11-04 at 9 21 17 PM" src="https://github.com/user-attachments/assets/392b32eb-ab5d-4f2a-b30b-f7a3ee09f874">
+<img width="405" alt="Screenshot 2024-11-04 at 11 24 33 PM" src="https://github.com/user-attachments/assets/9a06faca-dab9-49a6-875d-87b293ae71fe">
+
 
 
 ---
