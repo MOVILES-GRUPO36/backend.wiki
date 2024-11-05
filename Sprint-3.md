@@ -118,3 +118,9 @@ I added a coroutine in the map activity, so, everytime the activity is created, 
 
 <img src="https://github.com/user-attachments/assets/68bea6a3-c204-4bc4-adce-fd397c5c0c7b" width="200">
 
+## Caching strategies
+
+In the home activity, which shows the user the list of restaurants, I cache the restaurant's images as soon as they are retrieved from Firebase. I used Glide library for this. Caching the images means the next time the app retrieves the info from firebase, it doesn't have to download the URL's and display the images because they already are stored locally.
+
+<img src="https://github.com/user-attachments/assets/187d0657-0d8a-41ec-8557-bd986a81f8e6" width="600">
+
