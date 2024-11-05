@@ -63,6 +63,8 @@ In designing the order management system, we prioritized resilience in connectiv
 
 This decision is justified by the need to handle intermittent connectivity gracefully, which is common in mobile applications. Local storage not only offers a fallback mechanism but also reduces user frustration by allowing essential operations to continue offline. Furthermore, synchronizing data when the connection is reestablished prevents data loss, supports efficient data management, and enhances the overall performance of the app by reducing reliance on constant network access. This approach aligns with best practices for mobile application development, where connectivity can vary, ensuring the app remains functional in diverse user scenarios.
 
+# Strategies implemented
+
 Connectivity Strategies:
 
 * The strategy for eventual connectivity ensures that users can continue viewing and creating orders offline. Orders placed while offline are stored locally and automatically synchronized with the backend once the connection is restored, maintaining a seamless experience. (SG)
