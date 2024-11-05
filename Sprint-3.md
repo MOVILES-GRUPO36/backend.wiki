@@ -95,6 +95,7 @@ Catching:
 
 ## Business Questions
 I added a BQ type 3: Which is the least used feature by users? To implement it, I added a log event in each of the main features of the app (home, search and map, excluding profile). Every time a user taps a given feature, the event is sent to the Analytics service of Firebase.
+
 <img src="https://github.com/user-attachments/assets/96b8effb-3ac7-4202-b75d-cdda8d815201" width="600">
 
 ## Multi-threading strategy
@@ -110,9 +111,7 @@ I added a coroutine in the map activity, so, everytime the activity is created, 
 
 * Second, if the user tries to register and has no connection, the app will show them a friendly message indicating the lack of connection. Instead of the default exception returned by Firebase.
 
-
 <img src="https://github.com/user-attachments/assets/d731110a-3b7e-4300-9801-bd4c81796495" width="200">
-
 
 * Third, if the user tries to login, the the app will show them a friendly message indicating the lack of connection. Instead of the default exception returned by Firebase. As the app redirects the user to the home page after every login, I figured there was no need to handle a connectivity issue because if the login is successful, the app will also retrieve the restaurants successfully.
 
