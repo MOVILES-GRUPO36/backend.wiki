@@ -1,4 +1,13 @@
 # Features
+* Map View with restaurant annotations
+![IMG_3862](https://github.com/user-attachments/assets/49d02416-b4bf-49b7-94e9-dc191b9a12ed)
+* Restaurant Detail View
+![IMG_3863](https://github.com/user-attachments/assets/11b71b8d-da91-4838-b993-e949c5dda32a)
+* Edit Restaurant Products
+![IMG_3864](https://github.com/user-attachments/assets/e133d419-f92c-44f5-8108-70c118b93a69)
+* Add new Product
+![IMG_C201A753223F-1](https://github.com/user-attachments/assets/54096fcd-ebed-4a45-9757-1f3b135105d0)
+
 
 # Business Questions
 **Type 2:**
