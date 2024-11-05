@@ -56,3 +56,21 @@ What type of restaurants/markets are joining our app? **(Santiago Rappy)**
 
 BQ Picture: 
 ![image](https://github.com/user-attachments/assets/7a0903c6-8b62-4ce4-ab5d-f3c14557de85)
+
+# Design solutions with eventual connectivity strategies and argue your  choices
+
+In designing the order management system, we prioritized resilience in connectivity to ensure users can view past orders and place new ones even during network interruptions. When a connection is lost, users can still access previously created orders from local storage, providing continuity and improving the user experience. Additionally, users can place new orders that will be temporarily stored locally and automatically synced with the backend once connectivity is restored. This approach minimizes disruptions, enhances data integrity by preventing order loss, and ensures a seamless experience, even in challenging network environments. By implementing this solution, we increase the system’s reliability and maintain user trust, as they can interact with the app without needing a constant connection.
+
+This decision is justified by the need to handle intermittent connectivity gracefully, which is common in mobile applications. Local storage not only offers a fallback mechanism but also reduces user frustration by allowing essential operations to continue offline. Furthermore, synchronizing data when the connection is reestablished prevents data loss, supports efficient data management, and enhances the overall performance of the app by reducing reliance on constant network access. This approach aligns with best practices for mobile application development, where connectivity can vary, ensuring the app remains functional in diverse user scenarios.
+
+Connectivity Strategies:
+
+* The strategy for eventual connectivity ensures that users can continue viewing and creating orders offline. Orders placed while offline are stored locally and automatically synchronized with the backend once the connection is restored, maintaining a seamless experience. (SG)
+
+Local Storage Strategies:
+
+* Orders are saved in JSON format within the phone’s local storage. This allows quick access to the order code in case of connection loss, ensuring that users can claim their orders even offline. (SG)
+
+Multithreading Strategies:
+
+* Utilize Grand Central Dispatch (GCD) to handle multithreading, where time monitoring and alerts for upcoming orders are managed on a background thread. All backend fetch operations are performed asynchronously via GCD, enhancing app responsiveness and ensuring smooth data updates without impacting the user interface
