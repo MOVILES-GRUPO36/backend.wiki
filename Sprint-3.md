@@ -90,3 +90,30 @@ Multithreading Strategies:
 
 Catching: 
 ??????
+
+# Android
+
+## Business Questions
+I added a BQ type 3: Which is the least used feature by users? To implement it, I added a log event in each of the main features of the app (home, search and map, excluding profile). Every time a user taps a given feature, the event is sent to the Analytics service of Firebase.
+<img src="https://github.com/user-attachments/assets/96b8effb-3ac7-4202-b75d-cdda8d815201" width="600">
+
+## Multi-threading strategy
+I added a coroutine in the map activity, so, everytime the activity is created, the coroutine is launched and this coroutine basically checks every 5 seconds if there is connection. If there is not, a toast message will appear indicating the device has no connection and a retry button will also appear allowing the user to retry and show the restaurant locations on the map. If the connection is restored the message and button dissapear.
+
+<img src="https://github.com/user-attachments/assets/a691d98f-e312-49da-8e21-d332e5b656af" width="700">
+
+## Eventual connectivity strategies
+
+* First, as said just above, I manage connectivity issues in the map activity by informing the user there is connection and giving them the option to try again to pin nearby restaurants on the map
+
+<img src="https://github.com/user-attachments/assets/0914b0c4-e3f5-4480-ac8f-50c348bad494" width="200">
+
+* Second, if the user tries to register and has no connection, the app will show them a friendly message indicating the lack of connection. Instead of the default exception returned by Firebase.
+
+<img src="https://github.com/user-attachments/assets/d731110a-3b7e-4300-9801-bd4c81796495" width="200">
+
+
+* Third, if the user tries to login, the the app will show them a friendly message indicating the lack of connection. Instead of the default exception returned by Firebase. As the app redirects the user to the home page after every login, I figured there was no need to handle a connectivity issue because if the login is successful, the app will also retrieve the restaurants successfully.
+
+<img src="https://github.com/user-attachments/assets/68bea6a3-c204-4bc4-adce-fd397c5c0c7b" width="200">
+
