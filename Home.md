@@ -22,3 +22,6 @@ Welcome to the wiki of our group!
 * [Micro Sprint 7](https://github.com/MOVILES-GRUPO36/backend/wiki/Micro-Sprint-7)
 * [Sprint 2](https://github.com/MOVILES-GRUPO36/backend/wiki/Sprint-2)
 
+### Sprint 3
+* [Sprint 3](https://github.com/MOVILES-GRUPO36/backend/wiki/Sprint-3)
+
