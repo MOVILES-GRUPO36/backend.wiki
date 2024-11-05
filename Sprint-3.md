@@ -48,7 +48,11 @@ At what time of the day is it most likely to find the most products available? *
 **Type 4:**
 
 What are the most popular products amongst users? **(Sebastian Gaona)**
+
 BQ Picture: 
+
+<img width="339" alt="Screenshot 2024-11-04 at 9 21 17 PM" src="https://github.com/user-attachments/assets/392b32eb-ab5d-4f2a-b30b-f7a3ee09f874">
+
 
 ---
 
