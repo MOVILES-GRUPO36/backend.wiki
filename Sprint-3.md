@@ -110,6 +110,7 @@ I added a coroutine in the map activity, so, everytime the activity is created, 
 
 * Second, if the user tries to register and has no connection, the app will show them a friendly message indicating the lack of connection. Instead of the default exception returned by Firebase.
 
+
 <img src="https://github.com/user-attachments/assets/d731110a-3b7e-4300-9801-bd4c81796495" width="200">
 
 
