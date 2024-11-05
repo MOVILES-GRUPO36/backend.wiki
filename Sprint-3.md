@@ -150,3 +150,6 @@ In the home activity, which shows the user the list of restaurants, I cache the 
 
 <img src="https://github.com/user-attachments/assets/187d0657-0d8a-41ec-8557-bd986a81f8e6" width="600">
 
+# Ethical Component
+
+[Ethical Video](https://youtu.be/9mbEsdoYxys)
