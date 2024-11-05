@@ -115,7 +115,7 @@ This decision is justified by the need to handle intermittent connectivity grace
 
 * Updating the cached images on the main thread is essential for smooth, reliable UI updates, as all UI-related changes must occur on the main thread in iOS. This prevents issues like visual glitches, crashes, or race conditions, ensuring that the data displayed in the interface remains synchronized with the app’s state. By limiting UI modifications to the main thread, we maintain data integrity and provide a responsive user experience. (JM)
 
-**Caching strategies: **
+**Caching strategies:**
 * To optimize resource utilization and minimize unnecessary network requests, the images from restaurants were cached within the phone’s memory. This strategy eliminates the need for the app to repeatedly request images from the image server, thereby enhancing its performance. Additionally, the cached images are not required to be downloaded during the app’s initial view creation, reducing the computational burden and improving overall efficiency. (JM)
 
 # Android
