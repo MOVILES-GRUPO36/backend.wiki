@@ -5,7 +5,7 @@ Welcome to the wiki of our group!
 |-|-|-|-|
 | Daniel Santiago Rappy | 201921144 | d.rappy@uniandes.edu.co | sanrappy |
 | Sebastian Gaona | 202012158 | s.gaona@uniandes.edu.co | CodeGao21 |
-| Sara Benavides Mora | 202022464 | s.benavidesm@uniandes.edu.co | sarabemora |
+| <del>Sara Benavides Mora</del> | <del>202022464</del> | <del>s.benavidesm@uniandes.edu.co</del> | <del>sarabemora</del> |
 | Juan José Montenegro Chaves | 202012725 | j.montenegroc@uniandes.edu.co | jmontenegroc |
 | Santiago Andrés Gélvez Galvis | 202212387 | s.gelvez@uniandes.edu.co | PapiGelvez |
 | Nicolás Londoño Cuellar | 201821364 | n.londonoc@uniandes.edu.co | Darkoyd |
