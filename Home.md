@@ -8,7 +8,7 @@ Welcome to the wiki of our group!
 | <del>Sara Benavides Mora</del> | <del>202022464</del> | <del>s.benavidesm@uniandes.edu.co</del> | <del>sarabemora</del> |
 | Juan José Montenegro Chaves | 202012725 | j.montenegroc@uniandes.edu.co | jmontenegroc |
 | Santiago Andrés Gélvez Galvis | 202212387 | s.gelvez@uniandes.edu.co | PapiGelvez |
-| Nicolás Londoño Cuellar | 201821364 | n.londonoc@uniandes.edu.co | Darkoyd |
+| <del>Nicolás Londoño Cuellar</del> | <del>201821364 </del>| <del>n.londonoc@uniandes.edu.co</del> | <del>Darkoyd</del> |
 
 ## Content:
 
