@@ -70,7 +70,23 @@ As it can be seen above, the apps thread "a5palas12" (the green one) was asleep 
 
 <img src="https://github.com/user-attachments/assets/054cb2e3-b434-45b6-a038-6cc1d710ba9f" height="400">
 
+
 As it can be seen above, the memory usage reaches a maximum of 89,8MB after 3 seconds of opening the app, but it stays relatively constant throughout the entire scenario. The memory category with most usage is "Native", which is from objects allocated from C or C++ code. Even though the project has no C++ code, the android framework uses native memory to handle various tasks like image assets. This "Native" and the "Graphics" categories take up approx. half of the memory usage, which means that in this scenario what takes up most of memory is pixel display, graphics handling, and so on.
+
+2. Registering
+* CPU usage:
+
+* Memory usage:
+
+3. Browsing through home
+* CPU usage:
+
+* Memory usage:
+
+4. Browsing through map
+* CPU usage:
+
+* Memory usage:
 
 ### Micro-optimization implementation
 
