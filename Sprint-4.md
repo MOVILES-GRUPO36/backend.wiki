@@ -25,3 +25,31 @@
 Fixes from past sprint:
 - AddOrderView was fixed in 
 
+
+# iOS
+
+# Android
+
+## Micro-optimization strategies
+
+### Performance evaluation
+
+### Micro-optimization implementation
+
+### Performance evaluation after micro-optimizations
+
+
+## New features
+
+### Multi-threading strategy
+
+### Local storage strategy
+
+### Caching strategy
+
+### EvC strategy in the new features
+
+## New views
+
+## New BQ implementation
+
