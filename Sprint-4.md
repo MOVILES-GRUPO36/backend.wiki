@@ -57,6 +57,21 @@ Fixes from past sprint:
 
 ### Performance evaluation
 
+4 scenarios were defined, one for each current feature: registering a new user, logging in, browsing through the home activity (where restaurants are displayed) and browsing through the map (where nearby restaurants to the user are displayed. The following are the performance results of the 4 scenarios:
+
+1. Logging in:
+* CPU usage:
+
+![image](https://github.com/user-attachments/assets/a253ba49-c7c5-49c7-ae82-f63374cf0117)
+
+As it can be seen above, the apps thread "a5palas12" was asleep for almost all the time during this scenario, this is because the scenario is a simple form that only has two fields and a button that sends the login request to firebase. The maximum CPU usage during this scenario was just as the app was opened, with a peak of 15% CPU usage.
+
+* Memory usage:
+
+![image](https://github.com/user-attachments/assets/054cb2e3-b434-45b6-a038-6cc1d710ba9f)
+
+As it can be seen above, the memory usage reaches a maximum of 89,8MB after 3 seconds of opening the app, but it stays relatively constant throughout the entire scenario. The memory category with most usage is "Native", which is from objects allocated from C or C++ code. Even though the project has no C++ code, the android framework uses native memory to handle various tasks like image assets. This "Native" and the "Graphics" categories take up approx. half of the memory usage, which means that in this scenario what takes up most of memory is pixel display, graphics handling, and so on.
+
 ### Micro-optimization implementation
 
 ### Performance evaluation after micro-optimizations
