@@ -25,3 +25,5 @@ Welcome to the wiki of our group!
 ### Sprint 3
 * [Sprint 3](https://github.com/MOVILES-GRUPO36/backend/wiki/Sprint-3)
 
+### Sprint 4
+* [Sprint 4](https://github.com/MOVILES-GRUPO36/backend/wiki/Sprint-4)
