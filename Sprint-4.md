@@ -84,28 +84,9 @@ After the deletion process is completed, `DispatchQueue.main.async` is used to s
 
 The background thread performs the _heavy lifting_ (deleting data), while the main thread is used for updating the UI elements, such as showing an alert with success or failure messages.
 
-- The app retrieves information of an Nutritional API using background threads for consulting food information
+- The app retrieves information of an Nutritional API using background threads for consulting food information using the DispatchQueue
 
-do {
-                // Try decoding the data as an array first
-                if let decodedArray = try? JSONDecoder().decode([Nutrition].self, from: data) {
-                    DispatchQueue.main.async {
-                        self.nutritionData = decodedArray
-                    }
-                } else {
-                    // If decoding as an array fails, try decoding as a dictionary
-                    if let decodedDict = try? JSONDecoder().decode([String: String].self, from: data),
-                       let errorMessage = decodedDict["error"] {
-                        print("API Error: \(errorMessage)")
-                    } else {
-                        print("Unknown response format.")
-                    }
-                }
-            } catch {
-                print("Error decoding nutrition data: \(error)")
-            }
-        }.resume()
-    }
+<img width="682" alt="Screenshot 2024-12-02 at 11 09 00 PM" src="https://github.com/user-attachments/assets/d95e0784-3c2c-4b26-bbc5-258687cb4399">
 
 <img width="327" alt="Screenshot 2024-12-02 at 10 52 00 PM" src="https://github.com/user-attachments/assets/7e14c7b8-31a4-4710-a48c-e3c4fff4183a">
 
