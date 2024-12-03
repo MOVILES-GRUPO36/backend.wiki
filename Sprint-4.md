@@ -57,7 +57,9 @@ Fixes from past sprint:
 
 ## New BQ implementation
 
-- ""
+- **"How can the app make it easier for the user to understand the environmental significance of using the app?" (Type 2 BQ)**
+    - In order to address the question, a UserStatsView was designed to present key metrics in an intuitive and user-friendly format. This view consolidates three critical pieces of information—CO2 emissions saved, money saved, and food waste prevented—into a clear and accessible display. By quantifying the user's impact in these areas, the app makes the abstract concept of environmental savings tangible and easy to understand.
+    - The view uses concise, relatable metrics and, where appropriate, supplements them with comparisons (e.g., "about the same as planting X trees!") to provide additional context. This ensures users can quickly grasp the significance of their contributions without needing in-depth knowledge of environmental science or economics. The goal is to empower users to feel positive about their actions and to encourage continued engagement with the app.
 
 # Android
 
