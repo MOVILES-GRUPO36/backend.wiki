@@ -140,6 +140,12 @@ Users can now create a business that would immediately be included in our DB. We
 
 There is a coroutine running that checks if there are any changes done in the DB after the restaurants were already fetched into the local device. If there is any change (like a restaurant changing its name, or a new one being created), the coroutine updates the respective info.
 
+<img src="https://github.com/user-attachments/assets/b20b4e81-dc61-4cff-91b6-e3e2e9b423aa" height=500>
+
+<img src="https://github.com/user-attachments/assets/0c1b259f-ec65-4712-963b-1e521355c28d" height=500>
+
+La fondita de Don Armando got its name and photo changed
+
 ### Local storage strategy
 
 There is now a strategy that saves the user's last location when they last used the app. So instead of only obtaining the precise location of the user, the strategy checks first their previous location.
@@ -150,7 +156,7 @@ There is now a caching strategy that caches the nearest restaurants to the user.
 
 ### EvC strategy in the new features
 
-If the request to create a restaurant by the user fails (connection lost), the message given to them is clear and submitted data isn't lost after pressing the "Create" button.
+If the request to create a restaurant by the user fails (connection lost), the message given to them is clear and submitted data isn't lost after pressing the "Save Business" button.
 
 ## New views
 
