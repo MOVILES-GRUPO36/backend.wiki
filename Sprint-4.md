@@ -86,6 +86,27 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 
 - The app retrieves information of an Nutritional API using background threads for consulting food information
 
+do {
+                // Try decoding the data as an array first
+                if let decodedArray = try? JSONDecoder().decode([Nutrition].self, from: data) {
+                    DispatchQueue.main.async {
+                        self.nutritionData = decodedArray
+                    }
+                } else {
+                    // If decoding as an array fails, try decoding as a dictionary
+                    if let decodedDict = try? JSONDecoder().decode([String: String].self, from: data),
+                       let errorMessage = decodedDict["error"] {
+                        print("API Error: \(errorMessage)")
+                    } else {
+                        print("Unknown response format.")
+                    }
+                }
+            } catch {
+                print("Error decoding nutrition data: \(error)")
+            }
+        }.resume()
+    }
+
 <img width="327" alt="Screenshot 2024-12-02 at 10 52 00 PM" src="https://github.com/user-attachments/assets/7e14c7b8-31a4-4710-a48c-e3c4fff4183a">
 
 - The app shows a pop up when the pickup time is about to come, this monitoring a timer instance through an asynchronous thread
