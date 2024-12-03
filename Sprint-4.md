@@ -378,8 +378,10 @@ The cart products images are being stored on an NSCache structure. This strategy
 - A bar diagram is an ideal way to visualize this data because it effectively displays the frequency of order pickups across different time periods, making it easy to spot trends and fluctuations. The x-axis can represent time intervals (e.g., hours of the day), and the y-axis can show the frequency of orders. This simple, visual approach allows quick identification of peak and low-demand times, helping businesses make informed decisions about how to allocate resources and improve service delivery during various periods of the day.
 
 
+- **" What are the products that are being ordered the most by an user?" (Type 2 BQ)**
+![CE93C55A-1872-4FC2-B319-B0776704262F_4_5005_c](https://github.com/user-attachments/assets/38323613-dc11-4b3b-817d-02e147aef626)
 
-
+This question helps the user in the moments of indecision by allowing him to understand their behavior in the moment of ordering food. By showing him a pie chart where we shows his most ordered products, we improve the user experience.
 
 # Android
 
