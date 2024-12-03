@@ -266,11 +266,37 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 
 <img width="581" alt="Screenshot 2024-12-02 at 11 20 50 PM" src="https://github.com/user-attachments/assets/4f19f8b8-e727-47e8-8d94-63acd0454f57">
 
+#### Edit restaurant multithreading
+For this new feature which enables the user to edit their business. It was important to also focus on the performance and preventing the main thread block. For this we send the request that edits the business in the app's backend via an utility thread that allows the operation being performed without blocking the main thread.
 
+``` swift
+    private let distancesQueue = DispatchQueue(label: "5palas12.distancesQueue", qos: .utility)
 
+    func editRestaurant(_ updatedRestaurant: RestaurantModel) {
+        distancesQueue.async { [weak self] in
+            guard let self = self else { return }
+
+            if let index = self.restaurants.firstIndex(where: { $0.restaurantID == updatedRestaurant.restaurantID }) {
+                DispatchQueue.main.async {
+                    self.restaurants[index] = updatedRestaurant
+                }
+                self.calculateDistance(for: updatedRestaurant)
+                self.loadRestaurantImage(for: updatedRestaurant) { [weak self] image in
+                    DispatchQueue.main.async {
+                        self?.restaurants[index].cachedImage = image
+                    }
+                }
+            } else {
+                print("No se encontró el restaurante con el ID: \(String(describing: updatedRestaurant.restaurantID))")
+            }
+        }
+    }
+```
+![83E16358-41A2-4357-B055-1D43FAA70724_4_5005_c](https://github.com/user-attachments/assets/c5a922fe-f470-452b-bb4b-e3b0045e521a)
 
 ### Local storage strategy
-- The cart product information is being stored on a JSON file stored on userDefaults each time a new product is added to the cart. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
+#### Cart Local Storage strategy
+The cart product information is being stored on a JSON file stored on userDefaults each time a new product is added to the cart. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
 ``` swift
     private func saveCart() {
         let encoder = JSONEncoder()
@@ -293,7 +319,9 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 
 
 ### Caching strategy
-- The cart products images are being stored on an NSCache structure. This strategy is used for performance, so the app doesn't need to request the image to the web each time the cart is opened. Also when the app is closed the image is being persisted in the device. This allows to work in a better way improving the user's experience
+#### Cart Caching strategy
+
+The cart products images are being stored on an NSCache structure. This strategy is used for performance, so the app doesn't need to request the image to the web each time the cart is opened. Also when the app is closed the image is being persisted in the device. This allows to work in a better way improving the user's experience
 
 ``` swift
     private let imageCache = NSCache<NSString, UIImage>()
