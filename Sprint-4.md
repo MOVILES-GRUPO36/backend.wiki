@@ -23,7 +23,9 @@
 ***
 
 Fixes from past sprint:
-- AddOrderView was fixed in 
+- `AddOrderView` was fixed in this occasion and now we make sure that the user can only order from restaurants that have available products to order. We also added the information about the products so it is easy for users to know what they aee ordering, the price, weight and as a green app, the CO2 Emissions saved for using our app. This was possible to be made by updating the way the products are created in the app, this is made so we can calculate easily the CO2 Emissions depending on the category.
+
+- In the `LoginScreen` we added a progress bar that helps the user know if the action was correctly made and the app is trying to log in.
 
 
 # iOS
@@ -41,6 +43,8 @@ Fixes from past sprint:
 
 ### Multi-threading strategy
 
+- Finally it is possible to delete the business in `DeleteBusinessView`, this view makes use of a worker thread assigned by the DispatchQueue on an asynchronous way to make the process of deletion quicker.  
+
 ### Local storage strategy
 
 ### Caching strategy
@@ -49,7 +53,11 @@ Fixes from past sprint:
 
 ## New views
 
+- `DeleteBusinessView` is a newly created view that alows the user to delete the business he owns.
+
 ## New BQ implementation
+
+- ""
 
 # Android
 
