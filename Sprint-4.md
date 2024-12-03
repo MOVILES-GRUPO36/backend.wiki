@@ -23,9 +23,9 @@
 ***
 
 Fixes from past sprint:
-- `AddOrderView` was fixed in this occasion and now we make sure that the user can only order from restaurants that have available products to order. We also added the information about the products so it is easy for users to know what they aee ordering, the price, weight and as a green app, the CO2 Emissions saved for using our app. This was possible to be made by updating the way the products are created in the app, this is made so we can calculate easily the CO2 Emissions depending on the category.
+- The `AddOrderView` was updated to ensure that users can only place orders with restaurants offering products currently available for purchase. Additionally, detailed product information was added, including price, weight, and, aligned with our green mission, the CO2 emissions saved by using our app. These enhancements make it easier for users to make informed decisions. The CO2 emissions calculation is now seamlessly integrated into the product creation process, allowing the app to dynamically determine emissions savings based on product categories.
 
-- In the `LoginScreen` we added a progress bar that helps the user know if the action was correctly made and the app is trying to log in.
+- A progress bar was implemented on the `LoginScreen` to provide users with real-time feedback during the login process. This addition ensures that users clearly understand when their login action is being processed, improving the overall user experience and reducing uncertainty.
 
 
 # iOS
@@ -53,12 +53,12 @@ Fixes from past sprint:
 
 ## New views
 
-- `DeleteBusinessView` is a newly created view that alows the user to delete the business he owns.
+- `DeleteBusinessView` is a newly created view that allows the user to delete the business he owns.
 
 ## New BQ implementation
 
 - **"How can the app make it easier for the user to understand the environmental significance of using the app?" (Type 2 BQ)**
-    - In order to address the question, a UserStatsView was designed to present key metrics in an intuitive and user-friendly format. This view consolidates three critical pieces of information—CO2 emissions saved, money saved, and food waste prevented—into a clear and accessible display. By quantifying the user's impact in these areas, the app makes the abstract concept of environmental savings tangible and easy to understand.
+    - In order to address the question, a `UserStatsView` was designed to present key metrics in an intuitive and user-friendly format. This view consolidates three critical pieces of information—CO2 emissions saved, money saved, and food waste prevented—into a clear and accessible display. By quantifying the user's impact in these areas, the app makes the abstract concept of environmental savings tangible and easy to understand.
     - The view uses concise, relatable metrics and, where appropriate, supplements them with comparisons (e.g., "about the same as planting X trees!") to provide additional context. This ensures users can quickly grasp the significance of their contributions without needing in-depth knowledge of environmental science or economics. The goal is to empower users to feel positive about their actions and to encourage continued engagement with the app.
 
 # Android
