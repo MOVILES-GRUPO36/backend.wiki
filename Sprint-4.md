@@ -78,6 +78,7 @@ private func deleteBusiness() {
         }
     }
 ```
+In the provided code for the `DeleteBusinessView`, multi-threading is utilized to ensure that the deletion process is handled asynchronously, improving the performance and responsiveness of the app. The use of `DispatchQueue` allows the application to offload work to a background thread, while updating the UI on the main thread after the task is completed.
 
 ### Local storage strategy
 
