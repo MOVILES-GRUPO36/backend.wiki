@@ -69,7 +69,7 @@ Fixes from past sprint:
 
 4 scenarios were defined, one for each current feature: registering a new user, logging in, browsing through the home activity (where restaurants are displayed) and browsing through the map (where nearby restaurants to the user are displayed. The following are the performance results of the 4 scenarios:
 
-1. Logging in:
+**1. Logging in**
 * CPU usage:
 
 ![image](https://github.com/user-attachments/assets/a253ba49-c7c5-49c7-ae82-f63374cf0117)
@@ -82,12 +82,20 @@ As it can be seen above, the apps thread "a5palas12" (the green one) was asleep 
 
 As it can be seen above, the memory usage reaches a maximum of 89,8MB after 3 seconds of opening the app, but it stays relatively constant throughout the entire scenario. The memory category with most usage is "Native", which is from objects allocated from C or C++ code. Even though the project has no C++ code, the android framework uses native memory to handle various tasks like image assets. This "Native" and the "Graphics" categories take up approx. half of the memory usage, which means that in this scenario what takes up most of memory is pixel display, graphics handling, and so on.
 
-2. Registering
+**2. Registering**
 * CPU usage:
+
+![image](https://github.com/user-attachments/assets/fd942c61-f4f2-43da-8f8d-268532edcab2)
+
+Similarly to the previous scenario, the apps thread "a5palas12" (the green one) was asleep for almost all the time during this scenario, this is because the scenario is a simple form that only has five fields and a button that sends the register request to firebase. The maximum CPU usage during this scenario was somewhere between the middle, with a peak of 8% CPU usage. Which is less than the CPU usage of the login scenario.
 
 * Memory usage:
 
-3. Browsing through home
+<img src="https://github.com/user-attachments/assets/45a55e06-d541-4e86-85eb-cb62f908881f" height=400>
+
+As it can be seen above, the memory usage starts at ~57MB and increases steadily yet with a very mild gradient and barely reaches the 64MB mark by the end of the scenario. The category that takes up most of the memory in this scenario is "Code", which is memory that the app uses for code and resources, occupying almost a third of the memory usage. For some reason, this scenario takes less memory space than the login scenario. One would think that if there are more fields to fill, memory objects would take more space.
+
+**3. Browsing through home**
 * CPU usage:
 
 ![image](https://github.com/user-attachments/assets/608b416e-a11b-4e1f-a1dc-b02202f3a290)
@@ -100,10 +108,21 @@ As it can be seen above, the apps thread "a5palas12" (the green one) was way mor
 As it can be seen above, the memory usage reaches a maximum of 520,8MB just as the scenario begins. This huge increase is due to the fact that when the restaurant's information from firebase is retrieved, the URLs of the photos are loaded into ImageViews using Glide. And every single restaurant fetched has its associated image. This is why 71% of memory usage of this scenario belongs to the "Graphics" category alone during peak usage.
 
 
-4. Browsing through map
+**4. Browsing through map**
 * CPU usage:
 
+![image](https://github.com/user-attachments/assets/d56bdce2-6c09-4a9d-9ecc-c082e5e8c592)
+
+As it can be seen above, the apps' threads were way more active than in any other scenario. There are two peaks identified: the first one is just after the map button is tapped from the Home, you can see there is a gap between both activities because the map activity needs to render the map, obtain the user's location and fetch the nearest restaurants to the user. The second peak occurs when the map is zoomed out (new map tiles are needed) and moved (since 15th second), the scenario moved into a cluster of pins that could explain that second peak. The maximum value during the first peak is 50%, and the maximum value during the second peak is 52%. Another detail to note is that this scenario has much more threads working, there are a lot (more than 40 out of 131) of "androidmapsapi" threads related to the rendering of the map. 
+
+![image](https://github.com/user-attachments/assets/ea0ee3b8-6f9b-4986-b1d5-5431c7883bb5)
+
+
 * Memory usage:
+
+<img src="https://github.com/user-attachments/assets/6679a625-ff9a-4d67-af51-6b2dfa241af7" height=400>
+
+As it can be seen above, the memory usage reaches a maximum of 656,9MB just as the scenario begins (the map activity is called). The two biggest memory categories during this peak are "Graphics" and "Native", occupying ~86% of the memory usage. This is reasonable, as the map feature needs graphic resources as pins, latitudes and longitudes, streets, etc. Once the pins are in the map, as well as the user location, the memory decreases significantly to approx. 250MB (less than half the peak memory usage), maintains constant through the rest of the scenario with a little increase when a cluster of pins is discovered while browsing through the map (around 15s into the scenario). 
 
 ### Micro-optimization implementation
 
