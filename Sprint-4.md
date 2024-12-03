@@ -48,6 +48,73 @@ Fixes from past sprint:
     ...
 ```
 
+```swift
+    LazyVStack {
+                StatCardView(
+                    iconName: "banknote",
+                    title: "Money invested this month saving the planet!",
+                    value: String(format: "$%.2f", stats.moneySaved),
+                    footer: nil
+                )
+
+                StatCardView(
+                    iconName: "leaf.fill",
+                    title: "CO₂ saved this month!",
+                    value: String(format: "%.2f kg", stats.co2Saved),
+                    footer: treesPlanted
+                )
+
+                StatCardView(
+                    iconName: "fork.knife",
+                    title: "Amount of food saved from waste this month!",
+                    value: String(format: "%.2f kg", stats.weightSaved),
+                    footer: nil
+                )
+            }
+```
+
+```swift
+struct StatCardView: View {
+    var iconName: String
+    var title: String
+    var value: String
+    var footer: String?
+
+    var body: some View {
+        VStack {
+            HStack {
+                Image(systemName: iconName)
+                    .resizable()
+                    .frame(width: 30, height: 30)
+                    .foregroundColor(Color.fernGreen)
+                Text(title)
+                    .font(.headline)
+                    .fontWeight(.semibold)
+                    .padding(.leading, 10)
+            }
+            .padding()
+            Text(value)
+                .font(.largeTitle)
+                .fontWeight(.bold)
+                .foregroundColor(Color.fernGreen)
+                .padding(.top, 5)
+            if let footerText = footer {
+                Text(footerText)
+                    .font(.subheadline)
+                    .foregroundColor(.secondary)
+                    .padding(.top, 2)
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding()
+        .background(Color.white)
+        .cornerRadius(15)
+        .shadow(radius: 5)
+        .padding(.horizontal)
+    }
+}
+```
+
 #### Performance evaluation after micro-optimizations
 
 
