@@ -105,12 +105,52 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
             UserDefaults.standard.set(encoded, forKey: cartKey)
         }
     }
+
+    private func loadCart() {
+        if let data = UserDefaults.standard.data(forKey: cartKey) {
+            let decoder = JSONDecoder()
+            if let decoded = try? decoder.decode([ProductModel].self, from: data) {
+                self.products = decoded
+            }
+        }
+    }
 ```
 
 ![6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c](https://github.com/user-attachments/assets/07b3efff-c5cb-4164-8f2a-0003483fa5ba)
 
 
 ### Caching strategy
+- The cart products images are being stored on an NSCache structure. This strategy is used for performance, so the app doesn't need to request the image to the web each time the cart is opened. Also when the app is closed the image is being persisted in the device. This allows to work in a better way improving the user's experience
+
+``` swift
+    private let imageCache = NSCache<NSString, UIImage>()
+    func addProduct(_ product: ProductModel) {
+        if let cachedImage = getCachedImage(for: product.photo) {
+            products.append(product)
+            return
+        }
+        
+        downloadImage(from: product.photo) { [weak self] downloadedImage in
+            guard let self = self else { return }
+            if let image = downloadedImage {
+                self.cacheImage(image, for: product.photo)
+            }
+            self.products.append(product)
+        }
+    }
+    func cacheImage(_ image: UIImage, for url: String) {
+        imageCache.setObject(image, forKey: url as NSString)
+    }
+    
+    func getCachedImage(for url: String) -> UIImage? {
+        return imageCache.object(forKey: url as NSString)
+    }
+
+
+```
+![6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c](https://github.com/user-attachments/assets/225139f7-a07e-4771-b87f-d657ddce5ec9)
+
+
 
 ### EvC strategy in the new features
 
