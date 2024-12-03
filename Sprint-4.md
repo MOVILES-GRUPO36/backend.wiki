@@ -97,7 +97,7 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 
 
 ### Local storage strategy
-- The cart product information is being stored each time a new product is created. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
+- The cart product information is being stored on a JSON file stored on userDefaults each time a new product is added to the cart. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
 ``` swift
     private func saveCart() {
         let encoder = JSONEncoder()
@@ -105,7 +105,11 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
             UserDefaults.standard.set(encoded, forKey: cartKey)
         }
     }
-```
+``
+
+
+![Uploading 6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c.jpeg…]()
+`
 
 ### Caching strategy
 
