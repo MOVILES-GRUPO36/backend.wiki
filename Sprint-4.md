@@ -133,7 +133,7 @@ By instantiating a DAO once and reusing it throughout the lifecycle of a view or
     ...
 ```
 Reusing DAOs also ensures consistency in data access and prevents unnecessary reconnections or multiple fetches of the same data. It streamlines the codebase, reducing redundancy, and makes it easier to manage and maintain as the application grows. In a mobile app, where resources are limited, this optimization is crucial for keeping the app responsive and efficient.
----
+
 
 We wrapped the stats cards (money saved, CO₂ saved, weight saved) inside a LazyVStack, which only renders items that are visible on the screen. This ensures better performance when dealing with large datasets.
 
