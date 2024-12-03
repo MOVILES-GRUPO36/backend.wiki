@@ -94,6 +94,9 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 
  <img width="321" alt="Screenshot 2024-12-02 at 10 58 34 PM" src="https://github.com/user-attachments/assets/3fb74dd8-e79a-4ca1-813d-72a52d5ed4ac">
 
+<img width="581" alt="Screenshot 2024-12-02 at 11 20 50 PM" src="https://github.com/user-attachments/assets/4f19f8b8-e727-47e8-8d94-63acd0454f57">
+
+
 
 
 ### Local storage strategy
