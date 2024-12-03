@@ -116,6 +116,15 @@ do {
 
 
 ### Local storage strategy
+- The cart product information is being stored each time a new product is created. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
+``` swift
+    private func saveCart() {
+        let encoder = JSONEncoder()
+        if let encoded = try? encoder.encode(products) {
+            UserDefaults.standard.set(encoded, forKey: cartKey)
+        }
+    }
+```
 
 ### Caching strategy
 
