@@ -131,15 +131,30 @@ As it can be seen above, the memory usage reaches a maximum of 656,9MB just as t
 
 ## New features
 
+Users can now create a business that would immediately be included in our DB. We considered to only allow a maximum of one business per user, this seemed most logical. 
+
 ### Multi-threading strategy
+
+There is a coroutine running that checks if there are any changes done in the DB after the restaurants were already fetched into the local device. If there is any change (like a restaurant changing its name, or a new one being created), the coroutine updates the respective info.
 
 ### Local storage strategy
 
+There is now a strategy that saves the user's last location when they last used the app. So instead of only obtaining the precise location of the user, the strategy checks first their previous location.
+
 ### Caching strategy
+
+There is now a caching strategy that caches the nearest restaurants to the user. This makes sense because in most cases users won't be moving from city to city, caching the nearest restaurants is reasonable because they are going to be the most common restaurants fetched each time.
 
 ### EvC strategy in the new features
 
+If the request to create a restaurant by the user fails (connection lost), the message given to them is clear and submitted data isn't lost after pressing the "Create" button.
+
 ## New views
+
+There is now a search view that allows the user to search their favourite restaurants.
 
 ## New BQ implementation
 
+Type 4: What type of restaurants/markets are joining our app?
+
+This would be helpful to identify market trends in the food industry. Are some cuisines becoming more popular? Other are becoming less popular? This would be a discovery helpful to investors or entrepreneurs who want to begin their businesses.
