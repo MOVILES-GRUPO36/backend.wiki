@@ -50,6 +50,35 @@ Fixes from past sprint:
 
 <img src="https://github.com/user-attachments/assets/6f2bd546-100b-4f94-87a8-fa085cc3e58a" height="800" />
 
+```swift
+private func deleteBusiness() {
+        ...
+        restaurantDAO.deleteRestaurantByName(restaurantName) { result in
+            DispatchQueue.main.async {
+                switch result {
+                case .success:
+                    userDAO.removeRestaurantFromUser(email: userEmail) { updateResult in
+                        DispatchQueue.main.async {
+                            switch updateResult {
+                            case .success:
+                                alertMessage = "Restaurant deleted successfully!"
+                                viewModel.businessExists = false
+                                restaurant = nil
+                            case .failure(let error):
+                                alertMessage = "Failed to update user: \(error.localizedDescription)"
+                            }
+                            showAlert = true
+                        }
+                    }
+                case .failure(let error):
+                    alertMessage = "Failed to delete restaurant: \(error.localizedDescription)"
+                    showAlert = true
+                }
+            }
+        }
+    }
+```
+
 ### Local storage strategy
 
 ### Caching strategy
