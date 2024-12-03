@@ -133,6 +133,9 @@ As it can be seen above, the memory usage reaches a maximum of 656,9MB just as t
 
 Users can now create a business that would immediately be included in our DB. We considered to only allow a maximum of one business per user, this seemed most logical. 
 
+
+<img src="https://github.com/user-attachments/assets/1e1ac734-2341-439b-9863-96046d42fd6e" height=500>
+
 ### Multi-threading strategy
 
 There is a coroutine running that checks if there are any changes done in the DB after the restaurants were already fetched into the local device. If there is any change (like a restaurant changing its name, or a new one being created), the coroutine updates the respective info.
