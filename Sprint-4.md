@@ -81,10 +81,12 @@ As it can be seen above, the memory usage reaches a maximum of 89,8MB after 3 se
 * CPU usage:
 
 ![image](https://github.com/user-attachments/assets/608b416e-a11b-4e1f-a1dc-b02202f3a290)
+
 As it can be seen above, the apps thread "a5palas12" (the green one) was way more active than during the logging in scenario. It even had a "Waiting" state for almost 0.2s just at the beggining of the scenario because the app had to wait for the login request and its result. It is not considered negatively because there is nothing else the app could do at that time (if login was not successful, no point in showing the Home). The maximum CPU usage during this scenario was also at the beggining, with a peak of 27% CPU usage, just before starting to retrieve data from Firestore. 
 
 * Memory usage:
 <img src="https://github.com/user-attachments/assets/d34eb45c-5a2c-43f3-9e9b-baf911091d51" height=400>
+
 As it can be seen above, the memory usage reaches a maximum of 520,8MB just as the scenario begins. This huge increase is due to the fact that when the restaurant's information from firebase is retrieved, the URLs of the photos are loaded into ImageViews using Glide. And every single restaurant fetched has its associated image. This is why 71% of memory usage of this scenario belongs to the "Graphics" category alone during peak usage.
 
 
