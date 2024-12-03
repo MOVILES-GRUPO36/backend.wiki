@@ -298,6 +298,8 @@ There is now a search view that allows the user to search their favourite restau
 
 Type 4: What type of restaurants/markets are joining our app?
 
-This would be helpful to identify market trends in the food industry. Are some cuisines becoming more popular? Other are becoming less popular? This would be a discovery helpful to investors or entrepreneurs who want to begin their businesses.
+This would be helpful to identify market trends in the food industry. Are some cuisines becoming more popular and joining us more frequently? This would be a discovery helpful to investors or entrepreneurs who want to begin their businesses.
+
+<img src="https://github.com/user-attachments/assets/a2070cf5-2172-465b-94f3-596afe2e62cb" height=300>
 
 ## Video link
