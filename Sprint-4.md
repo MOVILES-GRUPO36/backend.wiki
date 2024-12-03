@@ -361,6 +361,16 @@ The cart products images are being stored on an NSCache structure. This strategy
 
 <img src="https://github.com/user-attachments/assets/6f2bd546-100b-4f94-87a8-fa085cc3e58a" height="800" />
 
+- `BusinessEditView` allows the user tho change their business information
+
+![83E16358-41A2-4357-B055-1D43FAA70724_4_5005_c](https://github.com/user-attachments/assets/03433279-b6ad-4fbb-b7a1-4d376062c28e)
+
+- `CartView` creates a new feature that allows the user to make an order with several products
+
+![6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c](https://github.com/user-attachments/assets/123e2a82-b064-4e3c-afc5-f16668d4ceb5)
+
+
+
 ## New BQ implementation
 
 - **"How can the app make it easier for the user to understand the environmental significance of using the app?" (Type 2 BQ)**
