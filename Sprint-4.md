@@ -41,12 +41,18 @@ Fixes from past sprint:
 
 #### Micro-optimization implementation
 
+By instantiating a DAO once and reusing it throughout the lifecycle of a view or component, we avoid the overhead of repeatedly creating new instances, which can be costly in terms of memory and processing time, especially when dealing with complex database or network operations.
+
 ```swift
     ...
     private var orderDAO = OrderDAO()
     private var productDAO = ProductDAO()
     ...
 ```
+Reusing DAOs also ensures consistency in data access and prevents unnecessary reconnections or multiple fetches of the same data. It streamlines the codebase, reducing redundancy, and makes it easier to manage and maintain as the application grows. In a mobile app, where resources are limited, this optimization is crucial for keeping the app responsive and efficient.
+---
+
+We wrapped the stats cards (money saved, CO₂ saved, weight saved) inside a LazyVStack, which only renders items that are visible on the screen. This ensures better performance when dealing with large datasets.
 
 ```swift
     LazyVStack {
@@ -72,6 +78,9 @@ Fixes from past sprint:
                 )
             }
 ```
+LazyVStack is a SwiftUI view that efficiently loads and displays only the visible items in a vertical stack, deferring the rendering of off-screen content until needed.
+
+This is particularly useful when dealing with large datasets, as it helps reduce memory usage and improves scrolling performance by avoiding the loading of unnecessary views.
 
 ```swift
 struct StatCardView: View {
@@ -114,6 +123,8 @@ struct StatCardView: View {
     }
 }
 ```
+This implementation promotes the Single Responsibility Principle, where each class or component has a clear, focused task, which makes the code more reusable and easier to debug. This separation of concerns improves both the performance and maintainability since we do not have to keep creating new components and can reuse one many times.
+
 
 #### Performance evaluation after micro-optimizations
 
