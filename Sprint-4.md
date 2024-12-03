@@ -105,11 +105,10 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
             UserDefaults.standard.set(encoded, forKey: cartKey)
         }
     }
-``
+```
 
+![6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c](https://github.com/user-attachments/assets/07b3efff-c5cb-4164-8f2a-0003483fa5ba)
 
-![Uploading 6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c.jpeg…]()
-`
 
 ### Caching strategy
 
