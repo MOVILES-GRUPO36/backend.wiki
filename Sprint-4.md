@@ -115,6 +115,16 @@ The background thread performs the _heavy lifting_ (deleting data), while the ma
 <img src="https://github.com/user-attachments/assets/7d61f5fc-3db8-43b1-bdae-c0ed1944b400" height="800" />
 
 
+- **" What are the peak times for order pickups, and how does demand vary during these periods?" (Type 4 BQ)**
+
+
+- This question is valuable because understanding the peak times for order pickups allows businesses to better manage resources, optimize staffing, and improve customer satisfaction. By identifying when demand is highest, a business can anticipate customer flow, reduce wait times, and ensure adequate inventory and personnel availability during these busy periods.
+
+- A bar diagram is an ideal way to visualize this data because it effectively displays the frequency of order pickups across different time periods, making it easy to spot trends and fluctuations. The x-axis can represent time intervals (e.g., hours of the day), and the y-axis can show the frequency of orders. This simple, visual approach allows quick identification of peak and low-demand times, helping businesses make informed decisions about how to allocate resources and improve service delivery during various periods of the day.
+
+
+
+
 
 # Android
 
