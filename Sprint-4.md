@@ -35,11 +35,20 @@ Fixes from past sprint:
 
 ## Micro-optimization strategies
 
-### Performance evaluation
+### Micro-Optimizations to `ProfileStatsView`
 
-### Micro-optimization implementation
+#### Performance evaluation
 
-### Performance evaluation after micro-optimizations
+#### Micro-optimization implementation
+
+```swift
+    ...
+    private var orderDAO = OrderDAO()
+    private var productDAO = ProductDAO()
+    ...
+```
+
+#### Performance evaluation after micro-optimizations
 
 
 ## New features
