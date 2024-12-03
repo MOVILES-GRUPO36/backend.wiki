@@ -141,7 +141,7 @@ First, we replaced all the findViewById() functions with binding, as shown below
 
 ![image](https://github.com/user-attachments/assets/520ec083-0f20-49ce-a105-c36538583e3a)
 
-Second, we removed some resources (like images) that were used but just as guides but never in real usage (for example, as xml tools). This helped reduce APK size. The image below was used to have an idea of what an actual profile would look like, note that inside the ImageView in the xml, the src image is shown as a "tool".
+Second, we removed some resources (like images) that were used but just as guides but never in real usage (for example, as xml tools). This helped reduce APK size. The image below was used to have an idea of what an actual profile would look like, note that inside the ImageView in the xml, the src image is shown as a "tool". It was deleted from the project.
 
 ![image](https://github.com/user-attachments/assets/d6b04f36-c8e5-4b79-aea9-8e93a41be665)
 
