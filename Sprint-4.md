@@ -137,6 +137,14 @@ As it can be seen above, the memory usage reaches a maximum of 656,9MB just as t
 
 ### Micro-optimization implementation
 
+First, we replaced all the findViewById() functions with binding, as shown below. As seen during class, findViewById() is an expensive call, especially if it is done frequently and in nested layouts. Replacing with binding is considered a micro-optimization.
+
+![image](https://github.com/user-attachments/assets/520ec083-0f20-49ce-a105-c36538583e3a)
+
+Second, we removed some resources (like images) that were used but just as guides but never in real usage (for example, as xml tools). This helped reduce APK size. The image below was used to have an idea of what an actual profile would look like, note that inside the ImageView in the xml, the src image is shown as a "tool".
+
+![image](https://github.com/user-attachments/assets/d6b04f36-c8e5-4b79-aea9-8e93a41be665)
+
 ### Performance evaluation after micro-optimizations
 
 
