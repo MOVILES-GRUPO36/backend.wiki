@@ -454,16 +454,12 @@ Second, we removed some resources (like images) that were used but just as guide
 
 ![image](https://github.com/user-attachments/assets/d6b04f36-c8e5-4b79-aea9-8e93a41be665)
 
-### Performance evaluation after micro-optimizations
-
-
 ## New features
 
 Users can now create a business that would immediately be included in our DB. We considered to only allow a maximum of one business per user, this seemed most logical. 
 
 
 <img src="https://github.com/user-attachments/assets/1e1ac734-2341-439b-9863-96046d42fd6e" height=500>
-
 
 
 ### Multi-threading strategy
