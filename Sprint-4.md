@@ -379,9 +379,11 @@ The cart products images are being stored on an NSCache structure. This strategy
 
 
 - **" What are the products that are being ordered the most by an user?" (Type 2 BQ)**
+This feature assists users in making informed decisions by providing insights into their ordering patterns. By presenting a pie chart displaying the user’s most frequently ordered products, we enhance the overall user experience.
+
 ![CE93C55A-1872-4FC2-B319-B0776704262F_4_5005_c](https://github.com/user-attachments/assets/38323613-dc11-4b3b-817d-02e147aef626)
 
-This question helps the user in the moments of indecision by allowing him to understand their behavior in the moment of ordering food. By showing him a pie chart where we shows his most ordered products, we improve the user experience.
+
 
 # Android
 
