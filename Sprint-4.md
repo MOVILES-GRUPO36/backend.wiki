@@ -390,3 +390,4 @@ This would be helpful to identify market trends in the food industry. Are some c
 <img src="https://github.com/user-attachments/assets/a2070cf5-2172-465b-94f3-596afe2e62cb" height=300>
 
 ## Video link
+https://www.youtube.com/watch?v=ljqbNx5Nmoo&ab_channel=WolfF
