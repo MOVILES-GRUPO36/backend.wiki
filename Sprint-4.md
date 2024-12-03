@@ -84,6 +84,16 @@ After the deletion process is completed, `DispatchQueue.main.async` is used to s
 
 The background thread performs the _heavy lifting_ (deleting data), while the main thread is used for updating the UI elements, such as showing an alert with success or failure messages.
 
+- The app retrieves information of an Nutritional API using background threads for consulting food information
+
+<img width="327" alt="Screenshot 2024-12-02 at 10 52 00 PM" src="https://github.com/user-attachments/assets/7e14c7b8-31a4-4710-a48c-e3c4fff4183a">
+
+- The app shows a pop up when the pickup time is about to come, this monitoring a timer instance through an asynchronous thread
+
+ <img width="321" alt="Screenshot 2024-12-02 at 10 58 34 PM" src="https://github.com/user-attachments/assets/3fb74dd8-e79a-4ca1-813d-72a52d5ed4ac">
+
+
+
 ### Local storage strategy
 
 ### Caching strategy
@@ -188,6 +198,8 @@ Users can now create a business that would immediately be included in our DB. We
 
 
 <img src="https://github.com/user-attachments/assets/1e1ac734-2341-439b-9863-96046d42fd6e" height=500>
+
+
 
 ### Multi-threading strategy
 
