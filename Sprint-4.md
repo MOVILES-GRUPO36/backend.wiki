@@ -34,6 +34,89 @@ Fixes from past sprint:
 # iOS
 
 ## Micro-optimization strategies
+### Micro-Optimizations to `RestaurantViewModel`
+For this view model, we observed that there were numerous strong references being overused, resulting in a significantly poor performance in the application. To address this issue, we implemented weak references for the ARC, enabling the collection and deletion of all the garbage and improving memory management.
+
+#### Performance evaluation
+![Screenshot 2024-12-02 at 23 40 11](https://github.com/user-attachments/assets/f295fa3d-31cd-4a10-9982-666cca171c8b)
+
+
+#### Micro-optimization implementation
+
+``` swift
+    private func cacheRestaurantsData() {
+        for i in 0..<restaurants.count {
+            loadRestaurantImage(for: restaurants[i]) { [weak self] image in
+                DispatchQueue.main.async {
+                    self?.restaurants[i].cachedImage = image
+                }
+            }
+        }
+    }
+
+    private func loadRestaurantImage(for restaurant: RestaurantModel, completion: @escaping (UIImage?) -> Void) {
+        let cacheKey = restaurant.photo 
+
+        if let cachedImage = imageCache.object(forKey: cacheKey as NSString) {
+            completion(cachedImage)
+            return
+        }
+
+        guard let imageURL = URL(string: restaurant.photo) else {
+            print("URL de la imagen no válida para el restaurante: \(restaurant.name)")
+            completion(nil)
+            return
+        }
+
+        URLSession.shared.dataTask(with: imageURL) { [weak self] data, _, error in
+            guard let self = self else { return }
+            guard let data = data, let image = UIImage(data: data), error == nil else {
+                print("Error al descargar imagen: \(error?.localizedDescription ?? "desconocido")")
+                completion(nil)
+                return
+            }
+
+            self.imageCache.setObject(image, forKey: cacheKey as NSString)
+            completion(image)
+        }.resume()
+    }
+    private func calculateDistances() {
+        guard let userLocation = locationManager.lastLocation else {
+            print("No se pudo obtener la ubicación del usuario")
+            return
+        }
+
+        let userLatitude = userLocation.coordinate.latitude
+        let userLongitude = userLocation.coordinate.longitude
+
+        DispatchQueue.main.async { [weak self] in
+            guard let self = self else { return }
+            for i in 0..<self.restaurants.count {
+                let restaurant = self.restaurants[i]
+                let distance = self.haversineDistance(
+                    lat1: userLatitude,
+                    lon1: userLongitude,
+                    lat2: restaurant.latitude,
+                    lon2: restaurant.longitude
+                )
+                self.restaurants[i].distance = distance
+            }
+        }
+    }
+
+    func startDistanceUpdates() {
+            distanceUpdateTimer = Timer.scheduledTimer(withTimeInterval: 30, repeats: true) { [weak self] _ in
+                self?.updateDistances()
+            }
+        }
+
+```
+
+#### Performance evaluation after micro-optimizations
+
+![Screenshot 2024-12-02 at 23 43 38](https://github.com/user-attachments/assets/9dd1dd06-e1dd-4f56-b67d-bb676dc15e56)
+
+
 
 ### Micro-Optimizations to `ProfileStatsView`
 
