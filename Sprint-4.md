@@ -22,7 +22,7 @@
 
 ***
 
-Fixes from past sprint:
+# Fixes from past sprint:
 - The `AddOrderView` was updated to ensure that users can only place orders with restaurants offering products currently available for purchase. Additionally, detailed product information was added, including price, weight, and, aligned with our green mission, the CO2 emissions saved by using our app. These enhancements make it easier for users to make informed decisions. The CO2 emissions calculation is now seamlessly integrated into the product creation process, allowing the app to dynamically determine emissions savings based on product categories.
 
 <img src="https://github.com/user-attachments/assets/cbba23a2-14de-4869-b2c1-a49aedfde8f6" height="800" />
@@ -30,6 +30,22 @@ Fixes from past sprint:
 - A progress bar was implemented on the `LoginScreen` to provide users with real-time feedback during the login process. This addition ensures that users clearly understand when their login action is being processed, improving the overall user experience and reducing uncertainty.
 
 <img src="https://github.com/user-attachments/assets/f0465ecb-a8f3-4ef3-930d-5ccdab23912e" height="800" />
+
+# Value Proposition
+
+1. Implemented Features
+
+- A platform connecting food businesses with consumers to purchase unsold food at a reduced price, minimizing waste.
+- Users can discover nearby stores and restaurants with available surplus food.
+- Personalized alerts for users about available food deals matching their preferences.
+- Displays environmental impact metrics for users, such as CO2 and financial savings.
+
+2. Business Questions addressed.
+
+- For food sellers:
+
+
+3. Collected data
 
 # iOS
 
