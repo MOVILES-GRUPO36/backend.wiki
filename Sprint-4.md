@@ -252,8 +252,8 @@ This implementation promotes the Single Responsibility Principle, where each cla
 ```swift
 private func deleteBusiness() {
         ...
-        restaurantDAO.deleteRestaurantByName(restaurantName) { result in
-            DispatchQueue.main.async {
+        DispatchQueue.global(qos: .userInitiated).async {
+            restaurantDAO.deleteRestaurantByName(restaurantName) { result in
                 switch result {
                 case .success:
                     userDAO.removeRestaurantFromUser(email: userEmail) { updateResult in
@@ -263,6 +263,7 @@ private func deleteBusiness() {
                                 alertMessage = "Restaurant deleted successfully!"
                                 viewModel.businessExists = false
                                 restaurant = nil
+                                userVM.userData?.restaurant = nil
                             case .failure(let error):
                                 alertMessage = "Failed to update user: \(error.localizedDescription)"
                             }
@@ -270,8 +271,10 @@ private func deleteBusiness() {
                         }
                     }
                 case .failure(let error):
-                    alertMessage = "Failed to delete restaurant: \(error.localizedDescription)"
-                    showAlert = true
+                    DispatchQueue.main.async {
+                        alertMessage = "Failed to delete restaurant: \(error.localizedDescription)"
+                        showAlert = true
+                    }
                 }
             }
         }
@@ -380,7 +383,88 @@ The cart products images are being stored on an NSCache structure. This strategy
 ```
 ![6DA0E496-7D33-4E42-BA88-7EF0305D8F94_4_5005_c](https://github.com/user-attachments/assets/225139f7-a07e-4771-b87f-d657ddce5ec9)
 
+#### `UserStatsView` Caching implementation. 
 
+Once the information stats are loaded for the first time, the data is saved in cache so it does not have to e calculated again and aggain
+
+```swift
+// ProfileStatsCache.swift
+final class ProfileStatsCache {
+    static let shared = ProfileStatsCache()
+    private init() {}
+    var stats: (moneySaved: Double, co2Saved: Double, weightSaved: Double)?
+    var treesPlanted: String?
+    func clearCache() {
+        stats = nil
+        treesPlanted = nil
+        print("Cache cleared.")
+    }
+}
+```
+
+When the statistics ought to be fetched the system will check first if the stats have already been cached, if in cache, they will load instantly from cache reducing load times and resource consumption greatly.
+
+```swift
+// ProfileStatsViewModel.swift
+    func fetchStats(for userEmail: String) {
+        print("fetchStats called for userEmail: \(userEmail)")
+        if let cachedStats = ProfileStatsCache.shared.stats {
+            stats = cachedStats
+            treesPlanted = ProfileStatsCache.shared.treesPlanted
+            print("Using cached stats: \(cachedStats)")
+            return
+        }
+        orderDAO.getAllOrders(byUserEmail: userEmail) { result in
+            switch result {
+            case .success(let orders):
+                print("Orders fetched successfully.")
+                self.calculateStats(from: orders)
+            case .failure(let error):
+                print("Failed to load orders: \(error.localizedDescription)")
+            }
+        }
+    }
+```
+
+If new orders are created then the statistics need to be updated, this is managed using `CreateOrder` as a Publisher that sends a notification to `UserStatsView` making the current cached data invalid, which will make the Stats View understand that the statistics need to be calculated once again.
+
+```swift
+// CreateOrderView.swift
+...
+    print("Posting notification: .ordersDidChange")
+        
+    NotificationCenter.default.post(
+        name: .ordersDidChange,
+        object: nil,
+        userInfo: ["userEmail": userEmail]
+    )
+...
+
+// NotificationExtensions.swift
+extension Notification.Name {
+    static let ordersDidChange = Notification.Name("ordersDidChange")
+}
+
+// ProfileStatsViewModel.swift
+...
+init(userEmail: String) {
+    self.userEmail = userEmail
+    NotificationCenter.default.addObserver(self, selector: #selector(handleOrderChange), name: .ordersDidChange, object: nil)
+}
+
+...
+
+@objc func handleOrderChange(_ notification: Notification) {
+    print("Notification .ordersDidChange received")
+        
+    if let userEmail = notification.userInfo?["userEmail"] as? String {
+        print("User email extracted from notification: \(userEmail)")
+        ProfileStatsCache.shared.clearCache()
+        fetchStats(for: userEmail)
+    }
+}
+...
+```
 
 ### EvC strategy in the new features
 
