@@ -42,10 +42,23 @@
 
 2. Business Questions addressed.
 
-- For food sellers:
+	- For food sellers:
+		- How can unsold food be monetized instead of wasted?
+	- For buyers
+		- How can the app make it easier for the user to understand the environmental significance of using the app?
+		- Where can I find affordable, surplus food options nearby?
+		-  Are there any available restaurants tailored to the user’s specific food preferences?
+	- For 5 pa' las 12 and allies.
+		- At what time of the day is it most likely to find the most products available? 
+		- What are the most popular products amongst users?
+		- What type of restaurants/markets are joining our app?
+		- What are the peak times for order pickups, and how does demand vary during these periods?
+		- What are the products that are being ordered the most by an user?
 
 
 3. Collected data
+
+- App usage patterns, purchase history (orders), personal information including name, surname, email and birthday. CO2 savings estimates based on food waste reduction. Location of businesses, surplus and inventory information of businesses (orders). 
 
 # iOS
 
