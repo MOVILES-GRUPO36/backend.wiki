@@ -366,6 +366,52 @@ Also, as this could be memory intensive, to avoid a hitch when loading the order
     }
 ```
 
+#### Multi-threading when deleting an account
+Now, it is possible to delete the user account. This is done using a background worker thread that manages the deletion process and then the UI is updated by the main thread. This was donde so the waiting times are reduced since this is a memory intensive operation.
+
+If the user has an associated restaurant the deletion process is not possible.
+
+<img src="https://github.com/user-attachments/assets/b91b35a4-ad29-4b88-970e-ec17a0437d8f" height="800">
+
+We can see that the user needs to reauthenticate in order to delte the account successfully, this is due to security concerns.
+<img src="https://github.com/user-attachments/assets/850e3d10-f4cf-4ae5-ba33-5a8b611d8961" height="800">
+
+Everything starts by the assignment of a background thread being generated.
+
+```swift
+DispatchQueue.global(qos: .userInitiated).async {
+user.reauthenticate(with: credential) { result, error in
+	if let error = error {
+		DispatchQueue.main.async {
+			deletionError = "Authentication failed: \(error.localizedDescription)"
+			isLoading = false
+		}
+		return
+	}
+	userDAO.deleteUserByEmail(email: email) { result in
+		switch result {
+		case .success:
+			user.delete { error in
+				DispatchQueue.main.async {
+					if let error = error {
+						deletionError = "Failed to delete account: \(error.localizedDescription)"
+					} else {
+						logout()
+						isLoggedIn = false
+					}
+					isLoading = false
+				}
+			}
+		case .failure(let error):
+			DispatchQueue.main.async {
+				deletionError = "Failed to delete Firestore record: \(error.localizedDescription)"
+				isLoading = false
+			}
+		}
+	}
+}
+```
+
 ### Local storage strategy
 #### Cart Local Storage strategy
 The cart product information is being stored on a JSON file stored on userDefaults each time a new product is added to the cart. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
