@@ -350,6 +350,7 @@ If the user has an associated restaurant the deletion process is not possible.
 <img src="https://github.com/user-attachments/assets/b91b35a4-ad29-4b88-970e-ec17a0437d8f" height="800">
 
 We can see that the user needs to reauthenticate in order to delte the account successfully, this is due to security concerns.
+
 <img src="https://github.com/user-attachments/assets/850e3d10-f4cf-4ae5-ba33-5a8b611d8961" height="800">
 
 Everything starts by the assignment of a background thread being generated.
