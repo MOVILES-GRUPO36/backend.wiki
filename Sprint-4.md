@@ -326,6 +326,46 @@ For this new feature which enables the user to edit their business. It was impor
 ```
 ![83E16358-41A2-4357-B055-1D43FAA70724_4_5005_c](https://github.com/user-attachments/assets/c5a922fe-f470-452b-bb4b-e3b0045e521a)
 
+#### Loading Order list multi-threading
+
+The app will now use a worker thread in the background to load the orders of the user as shown here:
+```swift
+    ...
+        DispatchQueue.global(qos: .background).async { [weak self] in
+            print("Fetching data on thread: \(Thread.current)") 
+            
+            self?.orderDAO.getAllOrders(byUserEmail: email) { result in
+                
+                DispatchQueue.main.async { [weak self] in
+                    print("Updating UI on thread: \(Thread.current)") 
+                    
+                    switch result {
+                    case .success(let orders):
+                        self?.orders = orders
+                        self?.errorMessage = nil
+                    case .failure(let error):
+                        self?.errorMessage = error.localizedDescription
+                    }
+                    
+                    self?.isLoading = false 
+                }
+            }
+```
+
+Also, as this could be memory intensive, to avoid a hitch when loading the orders in the main thread and updating the UI, now the app starts to load the orders the moment of startup, so when the user looks at the orders, the loading time is significantly smaller since it had already started loading.
+
+```swift
+    func setupInitialDataFetch() {
+        checkLoginStatus()
+        
+        if isLoggedIn, let email = UserDefaults.standard.string(forKey: "currentUserEmail") {
+            DispatchQueue.global(qos: .background).async {
+                ordersVM.fetchOrders(byUserEmail: email)
+            }
+        }
+    }
+```
+
 ### Local storage strategy
 #### Cart Local Storage strategy
 The cart product information is being stored on a JSON file stored on userDefaults each time a new product is added to the cart. This is important for the user to keep their cart on each session even if is offline or the application was closed. This also saves time by not sending to the app's remote storage or keeping it just in memory.
@@ -467,6 +507,23 @@ init(userEmail: String) {
 ```
 
 ### EvC strategy in the new features
+
+#### Payment Methods working both online and offline
+Due to the nature of the management of the payment methods on our app, them being stored locally on a JSON file we can then, with no problem create or delete cards without a problem being online and offline.
+
+- Displaying the cards online and offline:
+
+<div style="display: flex; justify-content: center; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/62e6fc47-74c6-4519-8614-5b6a833f2d14" height="800" margin-right="10">
+    <img src="https://github.com/user-attachments/assets/06a1b8b2-7ea0-4910-a70c-f2819f9a517d" height="800" margin-left="10">
+</div>
+
+- Adding cards offline and displaying online:
+
+<div style="display: flex; justify-content: center; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/51c4ecb4-5eb1-468b-9227-8630efe3c2e9" height="800" margin-right="10">
+    <img src="https://github.com/user-attachments/assets/9c799d9b-6017-4301-a741-95269b56c21e" height="800" margin-left="10">
+</div>
 
 ## New views
 
